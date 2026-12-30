@@ -2,6 +2,16 @@
 
 Newest entry first.
 
+## 2026-12-31: First real application, ai-recruiter-assistant (in review)
+
+- Added datasets built from the application's labels: 760 development and 1,140 test cases.
+- Added a small adapter that reads stored verdicts through the application's API. The
+  application itself is unchanged.
+- Verified locally: Ruff, mypy, 117 unit tests and 22 integration tests pass. The datasets match
+  the original labels in an independent check.
+- Remaining: a run against the real application, which needs its API key. Its own evaluation
+  reports 88.8% agreement on the test CVs, so the run should reproduce that number.
+
 ## 2026-12-30: Phase 4, Evaluation Engine (in review)
 
 - Added targets, deterministic metrics, the engine, summaries and `evalforge run`.

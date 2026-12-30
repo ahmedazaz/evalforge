@@ -1,0 +1,10 @@
+dataset_file = "test.jsonl"
+application = "ai-recruiter-assistant"
+prompt_version = "match-v1"
+
+[target]
+type = "python"
+function = "recruiter:verdict"
+
+[[metrics]]
+name = "exact_match"
