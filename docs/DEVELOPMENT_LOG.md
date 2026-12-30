@@ -2,6 +2,12 @@
 
 Newest entry first.
 
+## 2026-12-30: Phase 2, Project Setup (in progress)
+
+- Added the Python project, settings, local PostgreSQL and the first tests.
+- Verified locally: Ruff, mypy, 6 unit tests and 1 PostgreSQL integration test pass.
+- Remaining: continuous integration (P2-3).
+
 ## 2026-12-30: Phase 1, Requirements & Architecture
 
 - Wrote the PRD, architecture, decisions and contributor documents.

@@ -27,5 +27,21 @@ feat: report line numbers for invalid dataset rows
 Record important technical choices in [docs/DECISIONS.md](docs/DECISIONS.md), and add an
 entry to the [development log](docs/DEVELOPMENT_LOG.md) when a phase is completed.
 
-Never commit secrets or private datasets. Development setup commands will be added in
-Phase 2.
+Never commit secrets or private datasets.
+
+## Development setup
+
+Follow the [quick start](README.md#development-quick-start), then run these checks before
+opening a pull request:
+
+```bash
+uv run ruff check .
+uv run ruff format --check .
+uv run mypy
+uv run pytest
+```
+
+- `uv run pytest -m "not integration"` runs only the tests that need no database.
+- `docker compose down` stops PostgreSQL and keeps its data.
+- If port 5432 is already in use, stop the other service or change the port in both
+  `compose.yaml` and `.env`.
