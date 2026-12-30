@@ -2,6 +2,14 @@
 
 Newest entry first.
 
+## 2026-12-30: Phase 3, Dataset Management (in review)
+
+- Added dataset validation, immutable versions, migrations and CLI commands.
+- Removed the planned dataset description, because nothing uses it yet.
+- Started before Phase 2 finished, with approval, because GitHub had not started the CI
+  jobs. Nothing from this phase is merged until CI passes.
+- Verified locally: Ruff, mypy, 34 unit tests and 20 PostgreSQL integration tests pass.
+
 ## 2026-12-30: Phase 2, Project Setup (in progress)
 
 - Added the Python project, settings, local PostgreSQL and the first tests.

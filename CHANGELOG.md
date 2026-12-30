@@ -12,3 +12,5 @@ Based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions foll
 - Python project with an `evalforge --version` command
 - Settings from environment variables, with errors that never show rejected values
 - Local PostgreSQL through Docker Compose
+- JSONL dataset validation that reports every problem with its line and field
+- Immutable dataset versions, and `dataset import`, `list` and `show` commands

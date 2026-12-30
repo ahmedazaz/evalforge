@@ -1,0 +1,5 @@
+{"id": "ok", "input": "This line is valid"}
+{"input": "The id is missing"}
+{"id": "ok", "input": "This id is already used"}
+{"id": "typo", "input": "Wrong field name", "expected": "answer"}
+{"id": "broken", "input": 
