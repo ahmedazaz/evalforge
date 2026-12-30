@@ -17,3 +17,4 @@ Based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions foll
 - HTTP and Python targets for connecting an application
 - Exact match, keyword and JSON Schema metrics, plus error rate and latency
 - `evalforge run`, configured with a TOML file, and a demo application
+- Example that evaluates a real application, `ai-recruiter-assistant`

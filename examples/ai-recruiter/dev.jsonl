@@ -1,0 +1,760 @@
+{"id": "C002-J1-R1", "input": {"cv": "C002", "job": "J1", "kind": "required", "number": 1, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "3+ years building ML or NLP systems professionally"}}
+{"id": "C002-J1-R2", "input": {"cv": "C002", "job": "J1", "kind": "required", "number": 2, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Python"}}
+{"id": "C002-J1-R3", "input": {"cv": "C002", "job": "J1", "kind": "required", "number": 3, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Building LLM applications (prompting, structured outputs, tool calling)"}}
+{"id": "C002-J1-R4", "input": {"cv": "C002", "job": "J1", "kind": "required", "number": 4, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "RAG pipelines (chunking, embeddings, vector search)"}}
+{"id": "C002-J1-R5", "input": {"cv": "C002", "job": "J1", "kind": "required", "number": 5, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Deep learning framework"}}
+{"id": "C002-J1-R6", "input": {"cv": "C002", "job": "J1", "kind": "required", "number": 6, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Offline evaluation of ML/LLM systems"}}
+{"id": "C002-J1-R7", "input": {"cv": "C002", "job": "J1", "kind": "required", "number": 7, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Docker / deploying models as services"}}
+{"id": "C002-J1-R8", "input": {"cv": "C002", "job": "J1", "kind": "required", "number": 8, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS, Engineering, Mathematics or related, or equivalent experience"}}
+{"id": "C002-J1-P1", "input": {"cv": "C002", "job": "J1", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Fine-tuning language models"}}
+{"id": "C002-J1-P2", "input": {"cv": "C002", "job": "J1", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Vector databases"}}
+{"id": "C002-J1-P3", "input": {"cv": "C002", "job": "J1", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Model serving and inference optimisation"}}
+{"id": "C002-J1-P4", "input": {"cv": "C002", "job": "J1", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Major cloud provider"}}
+{"id": "C002-J1-P5", "input": {"cv": "C002", "job": "J1", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Master's in ML, CS or related"}}
+{"id": "C002-J2-R1", "input": {"cv": "C002", "job": "J2", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "3+ years of professional backend development"}}
+{"id": "C002-J2-R2", "input": {"cv": "C002", "job": "J2", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Python"}}
+{"id": "C002-J2-R3", "input": {"cv": "C002", "job": "J2", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "REST APIs with FastAPI or similar framework"}}
+{"id": "C002-J2-R4", "input": {"cv": "C002", "job": "J2", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Relational database design and SQL"}}
+{"id": "C002-J2-R5", "input": {"cv": "C002", "job": "J2", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Docker and CI/CD"}}
+{"id": "C002-J2-R6", "input": {"cv": "C002", "job": "J2", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Automated testing"}}
+{"id": "C002-J2-R7", "input": {"cv": "C002", "job": "J2", "kind": "required", "number": 7, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Bachelor's in CS or related, or equivalent experience"}}
+{"id": "C002-J2-P1", "input": {"cv": "C002", "job": "J2", "kind": "preferred", "number": 1, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Message queues or event streaming"}}
+{"id": "C002-J2-P2", "input": {"cv": "C002", "job": "J2", "kind": "preferred", "number": 2, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Kubernetes"}}
+{"id": "C002-J2-P3", "input": {"cv": "C002", "job": "J2", "kind": "preferred", "number": 3, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "AWS"}}
+{"id": "C002-J2-P4", "input": {"cv": "C002", "job": "J2", "kind": "preferred", "number": 4, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Observability tooling"}}
+{"id": "C002-J2-P5", "input": {"cv": "C002", "job": "J2", "kind": "preferred", "number": 5, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "API security practices"}}
+{"id": "C002-J2-P6", "input": {"cv": "C002", "job": "J2", "kind": "preferred", "number": 6, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Payments or fintech background"}}
+{"id": "C002-J3-R1", "input": {"cv": "C002", "job": "J3", "kind": "required", "number": 1, "count": 7}, "expected_output": "met", "metadata": {"requirement": "2+ years in a data analysis role"}}
+{"id": "C002-J3-R2", "input": {"cv": "C002", "job": "J3", "kind": "required", "number": 2, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Advanced SQL (joins, aggregations, window functions)"}}
+{"id": "C002-J3-R3", "input": {"cv": "C002", "job": "J3", "kind": "required", "number": 3, "count": 7}, "expected_output": "met", "metadata": {"requirement": "BI dashboards"}}
+{"id": "C002-J3-R4", "input": {"cv": "C002", "job": "J3", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Data analysis with Python (pandas) or R"}}
+{"id": "C002-J3-R5", "input": {"cv": "C002", "job": "J3", "kind": "required", "number": 5, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Statistics: hypothesis testing and A/B testing"}}
+{"id": "C002-J3-R6", "input": {"cv": "C002", "job": "J3", "kind": "required", "number": 6, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Communicating insights to non-technical stakeholders"}}
+{"id": "C002-J3-R7", "input": {"cv": "C002", "job": "J3", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in Statistics, Economics, Mathematics, CS or related"}}
+{"id": "C002-J3-P1", "input": {"cv": "C002", "job": "J3", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Cloud data warehouse"}}
+{"id": "C002-J3-P2", "input": {"cv": "C002", "job": "J3", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "dbt"}}
+{"id": "C002-J3-P3", "input": {"cv": "C002", "job": "J3", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Demand forecasting or time-series analysis"}}
+{"id": "C002-J3-P4", "input": {"cv": "C002", "job": "J3", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Advanced Excel"}}
+{"id": "C002-J3-P5", "input": {"cv": "C002", "job": "J3", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Retail or e-commerce experience"}}
+{"id": "C005-J1-R1", "input": {"cv": "C005", "job": "J1", "kind": "required", "number": 1, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "3+ years building ML or NLP systems professionally"}}
+{"id": "C005-J1-R2", "input": {"cv": "C005", "job": "J1", "kind": "required", "number": 2, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C005-J1-R3", "input": {"cv": "C005", "job": "J1", "kind": "required", "number": 3, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Building LLM applications (prompting, structured outputs, tool calling)"}}
+{"id": "C005-J1-R4", "input": {"cv": "C005", "job": "J1", "kind": "required", "number": 4, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "RAG pipelines (chunking, embeddings, vector search)"}}
+{"id": "C005-J1-R5", "input": {"cv": "C005", "job": "J1", "kind": "required", "number": 5, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Deep learning framework"}}
+{"id": "C005-J1-R6", "input": {"cv": "C005", "job": "J1", "kind": "required", "number": 6, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Offline evaluation of ML/LLM systems"}}
+{"id": "C005-J1-R7", "input": {"cv": "C005", "job": "J1", "kind": "required", "number": 7, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Docker / deploying models as services"}}
+{"id": "C005-J1-R8", "input": {"cv": "C005", "job": "J1", "kind": "required", "number": 8, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS, Engineering, Mathematics or related, or equivalent experience"}}
+{"id": "C005-J1-P1", "input": {"cv": "C005", "job": "J1", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Fine-tuning language models"}}
+{"id": "C005-J1-P2", "input": {"cv": "C005", "job": "J1", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Vector databases"}}
+{"id": "C005-J1-P3", "input": {"cv": "C005", "job": "J1", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Model serving and inference optimisation"}}
+{"id": "C005-J1-P4", "input": {"cv": "C005", "job": "J1", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Major cloud provider"}}
+{"id": "C005-J1-P5", "input": {"cv": "C005", "job": "J1", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Master's in ML, CS or related"}}
+{"id": "C005-J2-R1", "input": {"cv": "C005", "job": "J2", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "3+ years of professional backend development"}}
+{"id": "C005-J2-R2", "input": {"cv": "C005", "job": "J2", "kind": "required", "number": 2, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C005-J2-R3", "input": {"cv": "C005", "job": "J2", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "REST APIs with FastAPI or similar framework"}}
+{"id": "C005-J2-R4", "input": {"cv": "C005", "job": "J2", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Relational database design and SQL"}}
+{"id": "C005-J2-R5", "input": {"cv": "C005", "job": "J2", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Docker and CI/CD"}}
+{"id": "C005-J2-R6", "input": {"cv": "C005", "job": "J2", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Automated testing"}}
+{"id": "C005-J2-R7", "input": {"cv": "C005", "job": "J2", "kind": "required", "number": 7, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Bachelor's in CS or related, or equivalent experience"}}
+{"id": "C005-J2-P1", "input": {"cv": "C005", "job": "J2", "kind": "preferred", "number": 1, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Message queues or event streaming"}}
+{"id": "C005-J2-P2", "input": {"cv": "C005", "job": "J2", "kind": "preferred", "number": 2, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Kubernetes"}}
+{"id": "C005-J2-P3", "input": {"cv": "C005", "job": "J2", "kind": "preferred", "number": 3, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "AWS"}}
+{"id": "C005-J2-P4", "input": {"cv": "C005", "job": "J2", "kind": "preferred", "number": 4, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Observability tooling"}}
+{"id": "C005-J2-P5", "input": {"cv": "C005", "job": "J2", "kind": "preferred", "number": 5, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "API security practices"}}
+{"id": "C005-J2-P6", "input": {"cv": "C005", "job": "J2", "kind": "preferred", "number": 6, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Payments or fintech background"}}
+{"id": "C005-J3-R1", "input": {"cv": "C005", "job": "J3", "kind": "required", "number": 1, "count": 7}, "expected_output": "met", "metadata": {"requirement": "2+ years in a data analysis role"}}
+{"id": "C005-J3-R2", "input": {"cv": "C005", "job": "J3", "kind": "required", "number": 2, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Advanced SQL (joins, aggregations, window functions)"}}
+{"id": "C005-J3-R3", "input": {"cv": "C005", "job": "J3", "kind": "required", "number": 3, "count": 7}, "expected_output": "met", "metadata": {"requirement": "BI dashboards"}}
+{"id": "C005-J3-R4", "input": {"cv": "C005", "job": "J3", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Data analysis with Python (pandas) or R"}}
+{"id": "C005-J3-R5", "input": {"cv": "C005", "job": "J3", "kind": "required", "number": 5, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Statistics: hypothesis testing and A/B testing"}}
+{"id": "C005-J3-R6", "input": {"cv": "C005", "job": "J3", "kind": "required", "number": 6, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Communicating insights to non-technical stakeholders"}}
+{"id": "C005-J3-R7", "input": {"cv": "C005", "job": "J3", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in Statistics, Economics, Mathematics, CS or related"}}
+{"id": "C005-J3-P1", "input": {"cv": "C005", "job": "J3", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Cloud data warehouse"}}
+{"id": "C005-J3-P2", "input": {"cv": "C005", "job": "J3", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "met", "metadata": {"requirement": "dbt"}}
+{"id": "C005-J3-P3", "input": {"cv": "C005", "job": "J3", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Demand forecasting or time-series analysis"}}
+{"id": "C005-J3-P4", "input": {"cv": "C005", "job": "J3", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Advanced Excel"}}
+{"id": "C005-J3-P5", "input": {"cv": "C005", "job": "J3", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Retail or e-commerce experience"}}
+{"id": "C008-J1-R1", "input": {"cv": "C008", "job": "J1", "kind": "required", "number": 1, "count": 8}, "expected_output": "met", "metadata": {"requirement": "3+ years building ML or NLP systems professionally"}}
+{"id": "C008-J1-R2", "input": {"cv": "C008", "job": "J1", "kind": "required", "number": 2, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C008-J1-R3", "input": {"cv": "C008", "job": "J1", "kind": "required", "number": 3, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Building LLM applications (prompting, structured outputs, tool calling)"}}
+{"id": "C008-J1-R4", "input": {"cv": "C008", "job": "J1", "kind": "required", "number": 4, "count": 8}, "expected_output": "met", "metadata": {"requirement": "RAG pipelines (chunking, embeddings, vector search)"}}
+{"id": "C008-J1-R5", "input": {"cv": "C008", "job": "J1", "kind": "required", "number": 5, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Deep learning framework"}}
+{"id": "C008-J1-R6", "input": {"cv": "C008", "job": "J1", "kind": "required", "number": 6, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Offline evaluation of ML/LLM systems"}}
+{"id": "C008-J1-R7", "input": {"cv": "C008", "job": "J1", "kind": "required", "number": 7, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Docker / deploying models as services"}}
+{"id": "C008-J1-R8", "input": {"cv": "C008", "job": "J1", "kind": "required", "number": 8, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS, Engineering, Mathematics or related, or equivalent experience"}}
+{"id": "C008-J1-P1", "input": {"cv": "C008", "job": "J1", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Fine-tuning language models"}}
+{"id": "C008-J1-P2", "input": {"cv": "C008", "job": "J1", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Vector databases"}}
+{"id": "C008-J1-P3", "input": {"cv": "C008", "job": "J1", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Model serving and inference optimisation"}}
+{"id": "C008-J1-P4", "input": {"cv": "C008", "job": "J1", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Major cloud provider"}}
+{"id": "C008-J1-P5", "input": {"cv": "C008", "job": "J1", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Master's in ML, CS or related"}}
+{"id": "C008-J2-R1", "input": {"cv": "C008", "job": "J2", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "3+ years of professional backend development"}}
+{"id": "C008-J2-R2", "input": {"cv": "C008", "job": "J2", "kind": "required", "number": 2, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C008-J2-R3", "input": {"cv": "C008", "job": "J2", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "REST APIs with FastAPI or similar framework"}}
+{"id": "C008-J2-R4", "input": {"cv": "C008", "job": "J2", "kind": "required", "number": 4, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Relational database design and SQL"}}
+{"id": "C008-J2-R5", "input": {"cv": "C008", "job": "J2", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Docker and CI/CD"}}
+{"id": "C008-J2-R6", "input": {"cv": "C008", "job": "J2", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Automated testing"}}
+{"id": "C008-J2-R7", "input": {"cv": "C008", "job": "J2", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS or related, or equivalent experience"}}
+{"id": "C008-J2-P1", "input": {"cv": "C008", "job": "J2", "kind": "preferred", "number": 1, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Message queues or event streaming"}}
+{"id": "C008-J2-P2", "input": {"cv": "C008", "job": "J2", "kind": "preferred", "number": 2, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Kubernetes"}}
+{"id": "C008-J2-P3", "input": {"cv": "C008", "job": "J2", "kind": "preferred", "number": 3, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "AWS"}}
+{"id": "C008-J2-P4", "input": {"cv": "C008", "job": "J2", "kind": "preferred", "number": 4, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Observability tooling"}}
+{"id": "C008-J2-P5", "input": {"cv": "C008", "job": "J2", "kind": "preferred", "number": 5, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "API security practices"}}
+{"id": "C008-J2-P6", "input": {"cv": "C008", "job": "J2", "kind": "preferred", "number": 6, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Payments or fintech background"}}
+{"id": "C008-J3-R1", "input": {"cv": "C008", "job": "J3", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "2+ years in a data analysis role"}}
+{"id": "C008-J3-R2", "input": {"cv": "C008", "job": "J3", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Advanced SQL (joins, aggregations, window functions)"}}
+{"id": "C008-J3-R3", "input": {"cv": "C008", "job": "J3", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "BI dashboards"}}
+{"id": "C008-J3-R4", "input": {"cv": "C008", "job": "J3", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Data analysis with Python (pandas) or R"}}
+{"id": "C008-J3-R5", "input": {"cv": "C008", "job": "J3", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Statistics: hypothesis testing and A/B testing"}}
+{"id": "C008-J3-R6", "input": {"cv": "C008", "job": "J3", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Communicating insights to non-technical stakeholders"}}
+{"id": "C008-J3-R7", "input": {"cv": "C008", "job": "J3", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in Statistics, Economics, Mathematics, CS or related"}}
+{"id": "C008-J3-P1", "input": {"cv": "C008", "job": "J3", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Cloud data warehouse"}}
+{"id": "C008-J3-P2", "input": {"cv": "C008", "job": "J3", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "dbt"}}
+{"id": "C008-J3-P3", "input": {"cv": "C008", "job": "J3", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Demand forecasting or time-series analysis"}}
+{"id": "C008-J3-P4", "input": {"cv": "C008", "job": "J3", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Advanced Excel"}}
+{"id": "C008-J3-P5", "input": {"cv": "C008", "job": "J3", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Retail or e-commerce experience"}}
+{"id": "C011-J1-R1", "input": {"cv": "C011", "job": "J1", "kind": "required", "number": 1, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "3+ years building ML or NLP systems professionally"}}
+{"id": "C011-J1-R2", "input": {"cv": "C011", "job": "J1", "kind": "required", "number": 2, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C011-J1-R3", "input": {"cv": "C011", "job": "J1", "kind": "required", "number": 3, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Building LLM applications (prompting, structured outputs, tool calling)"}}
+{"id": "C011-J1-R4", "input": {"cv": "C011", "job": "J1", "kind": "required", "number": 4, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "RAG pipelines (chunking, embeddings, vector search)"}}
+{"id": "C011-J1-R5", "input": {"cv": "C011", "job": "J1", "kind": "required", "number": 5, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Deep learning framework"}}
+{"id": "C011-J1-R6", "input": {"cv": "C011", "job": "J1", "kind": "required", "number": 6, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Offline evaluation of ML/LLM systems"}}
+{"id": "C011-J1-R7", "input": {"cv": "C011", "job": "J1", "kind": "required", "number": 7, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Docker / deploying models as services"}}
+{"id": "C011-J1-R8", "input": {"cv": "C011", "job": "J1", "kind": "required", "number": 8, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS, Engineering, Mathematics or related, or equivalent experience"}}
+{"id": "C011-J1-P1", "input": {"cv": "C011", "job": "J1", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Fine-tuning language models"}}
+{"id": "C011-J1-P2", "input": {"cv": "C011", "job": "J1", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Vector databases"}}
+{"id": "C011-J1-P3", "input": {"cv": "C011", "job": "J1", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Model serving and inference optimisation"}}
+{"id": "C011-J1-P4", "input": {"cv": "C011", "job": "J1", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Major cloud provider"}}
+{"id": "C011-J1-P5", "input": {"cv": "C011", "job": "J1", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Master's in ML, CS or related"}}
+{"id": "C011-J2-R1", "input": {"cv": "C011", "job": "J2", "kind": "required", "number": 1, "count": 7}, "expected_output": "met", "metadata": {"requirement": "3+ years of professional backend development"}}
+{"id": "C011-J2-R2", "input": {"cv": "C011", "job": "J2", "kind": "required", "number": 2, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C011-J2-R3", "input": {"cv": "C011", "job": "J2", "kind": "required", "number": 3, "count": 7}, "expected_output": "met", "metadata": {"requirement": "REST APIs with FastAPI or similar framework"}}
+{"id": "C011-J2-R4", "input": {"cv": "C011", "job": "J2", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Relational database design and SQL"}}
+{"id": "C011-J2-R5", "input": {"cv": "C011", "job": "J2", "kind": "required", "number": 5, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Docker and CI/CD"}}
+{"id": "C011-J2-R6", "input": {"cv": "C011", "job": "J2", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Automated testing"}}
+{"id": "C011-J2-R7", "input": {"cv": "C011", "job": "J2", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS or related, or equivalent experience"}}
+{"id": "C011-J2-P1", "input": {"cv": "C011", "job": "J2", "kind": "preferred", "number": 1, "count": 6}, "expected_output": "met", "metadata": {"requirement": "Message queues or event streaming"}}
+{"id": "C011-J2-P2", "input": {"cv": "C011", "job": "J2", "kind": "preferred", "number": 2, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Kubernetes"}}
+{"id": "C011-J2-P3", "input": {"cv": "C011", "job": "J2", "kind": "preferred", "number": 3, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "AWS"}}
+{"id": "C011-J2-P4", "input": {"cv": "C011", "job": "J2", "kind": "preferred", "number": 4, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Observability tooling"}}
+{"id": "C011-J2-P5", "input": {"cv": "C011", "job": "J2", "kind": "preferred", "number": 5, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "API security practices"}}
+{"id": "C011-J2-P6", "input": {"cv": "C011", "job": "J2", "kind": "preferred", "number": 6, "count": 6}, "expected_output": "met", "metadata": {"requirement": "Payments or fintech background"}}
+{"id": "C011-J3-R1", "input": {"cv": "C011", "job": "J3", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "2+ years in a data analysis role"}}
+{"id": "C011-J3-R2", "input": {"cv": "C011", "job": "J3", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Advanced SQL (joins, aggregations, window functions)"}}
+{"id": "C011-J3-R3", "input": {"cv": "C011", "job": "J3", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "BI dashboards"}}
+{"id": "C011-J3-R4", "input": {"cv": "C011", "job": "J3", "kind": "required", "number": 4, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Data analysis with Python (pandas) or R"}}
+{"id": "C011-J3-R5", "input": {"cv": "C011", "job": "J3", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Statistics: hypothesis testing and A/B testing"}}
+{"id": "C011-J3-R6", "input": {"cv": "C011", "job": "J3", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Communicating insights to non-technical stakeholders"}}
+{"id": "C011-J3-R7", "input": {"cv": "C011", "job": "J3", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in Statistics, Economics, Mathematics, CS or related"}}
+{"id": "C011-J3-P1", "input": {"cv": "C011", "job": "J3", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Cloud data warehouse"}}
+{"id": "C011-J3-P2", "input": {"cv": "C011", "job": "J3", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "dbt"}}
+{"id": "C011-J3-P3", "input": {"cv": "C011", "job": "J3", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Demand forecasting or time-series analysis"}}
+{"id": "C011-J3-P4", "input": {"cv": "C011", "job": "J3", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Advanced Excel"}}
+{"id": "C011-J3-P5", "input": {"cv": "C011", "job": "J3", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Retail or e-commerce experience"}}
+{"id": "C014-J1-R1", "input": {"cv": "C014", "job": "J1", "kind": "required", "number": 1, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "3+ years building ML or NLP systems professionally"}}
+{"id": "C014-J1-R2", "input": {"cv": "C014", "job": "J1", "kind": "required", "number": 2, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Python"}}
+{"id": "C014-J1-R3", "input": {"cv": "C014", "job": "J1", "kind": "required", "number": 3, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Building LLM applications (prompting, structured outputs, tool calling)"}}
+{"id": "C014-J1-R4", "input": {"cv": "C014", "job": "J1", "kind": "required", "number": 4, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "RAG pipelines (chunking, embeddings, vector search)"}}
+{"id": "C014-J1-R5", "input": {"cv": "C014", "job": "J1", "kind": "required", "number": 5, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Deep learning framework"}}
+{"id": "C014-J1-R6", "input": {"cv": "C014", "job": "J1", "kind": "required", "number": 6, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Offline evaluation of ML/LLM systems"}}
+{"id": "C014-J1-R7", "input": {"cv": "C014", "job": "J1", "kind": "required", "number": 7, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Docker / deploying models as services"}}
+{"id": "C014-J1-R8", "input": {"cv": "C014", "job": "J1", "kind": "required", "number": 8, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Bachelor's in CS, Engineering, Mathematics or related, or equivalent experience"}}
+{"id": "C014-J1-P1", "input": {"cv": "C014", "job": "J1", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Fine-tuning language models"}}
+{"id": "C014-J1-P2", "input": {"cv": "C014", "job": "J1", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Vector databases"}}
+{"id": "C014-J1-P3", "input": {"cv": "C014", "job": "J1", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Model serving and inference optimisation"}}
+{"id": "C014-J1-P4", "input": {"cv": "C014", "job": "J1", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Major cloud provider"}}
+{"id": "C014-J1-P5", "input": {"cv": "C014", "job": "J1", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Master's in ML, CS or related"}}
+{"id": "C014-J2-R1", "input": {"cv": "C014", "job": "J2", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "3+ years of professional backend development"}}
+{"id": "C014-J2-R2", "input": {"cv": "C014", "job": "J2", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Python"}}
+{"id": "C014-J2-R3", "input": {"cv": "C014", "job": "J2", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "REST APIs with FastAPI or similar framework"}}
+{"id": "C014-J2-R4", "input": {"cv": "C014", "job": "J2", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Relational database design and SQL"}}
+{"id": "C014-J2-R5", "input": {"cv": "C014", "job": "J2", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Docker and CI/CD"}}
+{"id": "C014-J2-R6", "input": {"cv": "C014", "job": "J2", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Automated testing"}}
+{"id": "C014-J2-R7", "input": {"cv": "C014", "job": "J2", "kind": "required", "number": 7, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Bachelor's in CS or related, or equivalent experience"}}
+{"id": "C014-J2-P1", "input": {"cv": "C014", "job": "J2", "kind": "preferred", "number": 1, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Message queues or event streaming"}}
+{"id": "C014-J2-P2", "input": {"cv": "C014", "job": "J2", "kind": "preferred", "number": 2, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Kubernetes"}}
+{"id": "C014-J2-P3", "input": {"cv": "C014", "job": "J2", "kind": "preferred", "number": 3, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "AWS"}}
+{"id": "C014-J2-P4", "input": {"cv": "C014", "job": "J2", "kind": "preferred", "number": 4, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Observability tooling"}}
+{"id": "C014-J2-P5", "input": {"cv": "C014", "job": "J2", "kind": "preferred", "number": 5, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "API security practices"}}
+{"id": "C014-J2-P6", "input": {"cv": "C014", "job": "J2", "kind": "preferred", "number": 6, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Payments or fintech background"}}
+{"id": "C014-J3-R1", "input": {"cv": "C014", "job": "J3", "kind": "required", "number": 1, "count": 7}, "expected_output": "not_met", "metadata": {"requirement": "2+ years in a data analysis role"}}
+{"id": "C014-J3-R2", "input": {"cv": "C014", "job": "J3", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Advanced SQL (joins, aggregations, window functions)"}}
+{"id": "C014-J3-R3", "input": {"cv": "C014", "job": "J3", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "BI dashboards"}}
+{"id": "C014-J3-R4", "input": {"cv": "C014", "job": "J3", "kind": "required", "number": 4, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Data analysis with Python (pandas) or R"}}
+{"id": "C014-J3-R5", "input": {"cv": "C014", "job": "J3", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Statistics: hypothesis testing and A/B testing"}}
+{"id": "C014-J3-R6", "input": {"cv": "C014", "job": "J3", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Communicating insights to non-technical stakeholders"}}
+{"id": "C014-J3-R7", "input": {"cv": "C014", "job": "J3", "kind": "required", "number": 7, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Bachelor's in Statistics, Economics, Mathematics, CS or related"}}
+{"id": "C014-J3-P1", "input": {"cv": "C014", "job": "J3", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Cloud data warehouse"}}
+{"id": "C014-J3-P2", "input": {"cv": "C014", "job": "J3", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "dbt"}}
+{"id": "C014-J3-P3", "input": {"cv": "C014", "job": "J3", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Demand forecasting or time-series analysis"}}
+{"id": "C014-J3-P4", "input": {"cv": "C014", "job": "J3", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Advanced Excel"}}
+{"id": "C014-J3-P5", "input": {"cv": "C014", "job": "J3", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Retail or e-commerce experience"}}
+{"id": "C016-J1-R1", "input": {"cv": "C016", "job": "J1", "kind": "required", "number": 1, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "3+ years building ML or NLP systems professionally"}}
+{"id": "C016-J1-R2", "input": {"cv": "C016", "job": "J1", "kind": "required", "number": 2, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Python"}}
+{"id": "C016-J1-R3", "input": {"cv": "C016", "job": "J1", "kind": "required", "number": 3, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Building LLM applications (prompting, structured outputs, tool calling)"}}
+{"id": "C016-J1-R4", "input": {"cv": "C016", "job": "J1", "kind": "required", "number": 4, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "RAG pipelines (chunking, embeddings, vector search)"}}
+{"id": "C016-J1-R5", "input": {"cv": "C016", "job": "J1", "kind": "required", "number": 5, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Deep learning framework"}}
+{"id": "C016-J1-R6", "input": {"cv": "C016", "job": "J1", "kind": "required", "number": 6, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Offline evaluation of ML/LLM systems"}}
+{"id": "C016-J1-R7", "input": {"cv": "C016", "job": "J1", "kind": "required", "number": 7, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Docker / deploying models as services"}}
+{"id": "C016-J1-R8", "input": {"cv": "C016", "job": "J1", "kind": "required", "number": 8, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Bachelor's in CS, Engineering, Mathematics or related, or equivalent experience"}}
+{"id": "C016-J1-P1", "input": {"cv": "C016", "job": "J1", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Fine-tuning language models"}}
+{"id": "C016-J1-P2", "input": {"cv": "C016", "job": "J1", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Vector databases"}}
+{"id": "C016-J1-P3", "input": {"cv": "C016", "job": "J1", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Model serving and inference optimisation"}}
+{"id": "C016-J1-P4", "input": {"cv": "C016", "job": "J1", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Major cloud provider"}}
+{"id": "C016-J1-P5", "input": {"cv": "C016", "job": "J1", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Master's in ML, CS or related"}}
+{"id": "C016-J2-R1", "input": {"cv": "C016", "job": "J2", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "3+ years of professional backend development"}}
+{"id": "C016-J2-R2", "input": {"cv": "C016", "job": "J2", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Python"}}
+{"id": "C016-J2-R3", "input": {"cv": "C016", "job": "J2", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "REST APIs with FastAPI or similar framework"}}
+{"id": "C016-J2-R4", "input": {"cv": "C016", "job": "J2", "kind": "required", "number": 4, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Relational database design and SQL"}}
+{"id": "C016-J2-R5", "input": {"cv": "C016", "job": "J2", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Docker and CI/CD"}}
+{"id": "C016-J2-R6", "input": {"cv": "C016", "job": "J2", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Automated testing"}}
+{"id": "C016-J2-R7", "input": {"cv": "C016", "job": "J2", "kind": "required", "number": 7, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Bachelor's in CS or related, or equivalent experience"}}
+{"id": "C016-J2-P1", "input": {"cv": "C016", "job": "J2", "kind": "preferred", "number": 1, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Message queues or event streaming"}}
+{"id": "C016-J2-P2", "input": {"cv": "C016", "job": "J2", "kind": "preferred", "number": 2, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Kubernetes"}}
+{"id": "C016-J2-P3", "input": {"cv": "C016", "job": "J2", "kind": "preferred", "number": 3, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "AWS"}}
+{"id": "C016-J2-P4", "input": {"cv": "C016", "job": "J2", "kind": "preferred", "number": 4, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Observability tooling"}}
+{"id": "C016-J2-P5", "input": {"cv": "C016", "job": "J2", "kind": "preferred", "number": 5, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "API security practices"}}
+{"id": "C016-J2-P6", "input": {"cv": "C016", "job": "J2", "kind": "preferred", "number": 6, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Payments or fintech background"}}
+{"id": "C016-J3-R1", "input": {"cv": "C016", "job": "J3", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "2+ years in a data analysis role"}}
+{"id": "C016-J3-R2", "input": {"cv": "C016", "job": "J3", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Advanced SQL (joins, aggregations, window functions)"}}
+{"id": "C016-J3-R3", "input": {"cv": "C016", "job": "J3", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "BI dashboards"}}
+{"id": "C016-J3-R4", "input": {"cv": "C016", "job": "J3", "kind": "required", "number": 4, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Data analysis with Python (pandas) or R"}}
+{"id": "C016-J3-R5", "input": {"cv": "C016", "job": "J3", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Statistics: hypothesis testing and A/B testing"}}
+{"id": "C016-J3-R6", "input": {"cv": "C016", "job": "J3", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Communicating insights to non-technical stakeholders"}}
+{"id": "C016-J3-R7", "input": {"cv": "C016", "job": "J3", "kind": "required", "number": 7, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Bachelor's in Statistics, Economics, Mathematics, CS or related"}}
+{"id": "C016-J3-P1", "input": {"cv": "C016", "job": "J3", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Cloud data warehouse"}}
+{"id": "C016-J3-P2", "input": {"cv": "C016", "job": "J3", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "dbt"}}
+{"id": "C016-J3-P3", "input": {"cv": "C016", "job": "J3", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Demand forecasting or time-series analysis"}}
+{"id": "C016-J3-P4", "input": {"cv": "C016", "job": "J3", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Advanced Excel"}}
+{"id": "C016-J3-P5", "input": {"cv": "C016", "job": "J3", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Retail or e-commerce experience"}}
+{"id": "C019-J1-R1", "input": {"cv": "C019", "job": "J1", "kind": "required", "number": 1, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "3+ years building ML or NLP systems professionally"}}
+{"id": "C019-J1-R2", "input": {"cv": "C019", "job": "J1", "kind": "required", "number": 2, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Python"}}
+{"id": "C019-J1-R3", "input": {"cv": "C019", "job": "J1", "kind": "required", "number": 3, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Building LLM applications (prompting, structured outputs, tool calling)"}}
+{"id": "C019-J1-R4", "input": {"cv": "C019", "job": "J1", "kind": "required", "number": 4, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "RAG pipelines (chunking, embeddings, vector search)"}}
+{"id": "C019-J1-R5", "input": {"cv": "C019", "job": "J1", "kind": "required", "number": 5, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Deep learning framework"}}
+{"id": "C019-J1-R6", "input": {"cv": "C019", "job": "J1", "kind": "required", "number": 6, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Offline evaluation of ML/LLM systems"}}
+{"id": "C019-J1-R7", "input": {"cv": "C019", "job": "J1", "kind": "required", "number": 7, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Docker / deploying models as services"}}
+{"id": "C019-J1-R8", "input": {"cv": "C019", "job": "J1", "kind": "required", "number": 8, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Bachelor's in CS, Engineering, Mathematics or related, or equivalent experience"}}
+{"id": "C019-J1-P1", "input": {"cv": "C019", "job": "J1", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Fine-tuning language models"}}
+{"id": "C019-J1-P2", "input": {"cv": "C019", "job": "J1", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Vector databases"}}
+{"id": "C019-J1-P3", "input": {"cv": "C019", "job": "J1", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Model serving and inference optimisation"}}
+{"id": "C019-J1-P4", "input": {"cv": "C019", "job": "J1", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Major cloud provider"}}
+{"id": "C019-J1-P5", "input": {"cv": "C019", "job": "J1", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Master's in ML, CS or related"}}
+{"id": "C019-J2-R1", "input": {"cv": "C019", "job": "J2", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "3+ years of professional backend development"}}
+{"id": "C019-J2-R2", "input": {"cv": "C019", "job": "J2", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Python"}}
+{"id": "C019-J2-R3", "input": {"cv": "C019", "job": "J2", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "REST APIs with FastAPI or similar framework"}}
+{"id": "C019-J2-R4", "input": {"cv": "C019", "job": "J2", "kind": "required", "number": 4, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Relational database design and SQL"}}
+{"id": "C019-J2-R5", "input": {"cv": "C019", "job": "J2", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Docker and CI/CD"}}
+{"id": "C019-J2-R6", "input": {"cv": "C019", "job": "J2", "kind": "required", "number": 6, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Automated testing"}}
+{"id": "C019-J2-R7", "input": {"cv": "C019", "job": "J2", "kind": "required", "number": 7, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Bachelor's in CS or related, or equivalent experience"}}
+{"id": "C019-J2-P1", "input": {"cv": "C019", "job": "J2", "kind": "preferred", "number": 1, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Message queues or event streaming"}}
+{"id": "C019-J2-P2", "input": {"cv": "C019", "job": "J2", "kind": "preferred", "number": 2, "count": 6}, "expected_output": "met", "metadata": {"requirement": "Kubernetes"}}
+{"id": "C019-J2-P3", "input": {"cv": "C019", "job": "J2", "kind": "preferred", "number": 3, "count": 6}, "expected_output": "met", "metadata": {"requirement": "AWS"}}
+{"id": "C019-J2-P4", "input": {"cv": "C019", "job": "J2", "kind": "preferred", "number": 4, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Observability tooling"}}
+{"id": "C019-J2-P5", "input": {"cv": "C019", "job": "J2", "kind": "preferred", "number": 5, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "API security practices"}}
+{"id": "C019-J2-P6", "input": {"cv": "C019", "job": "J2", "kind": "preferred", "number": 6, "count": 6}, "expected_output": "met", "metadata": {"requirement": "Payments or fintech background"}}
+{"id": "C019-J3-R1", "input": {"cv": "C019", "job": "J3", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "2+ years in a data analysis role"}}
+{"id": "C019-J3-R2", "input": {"cv": "C019", "job": "J3", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Advanced SQL (joins, aggregations, window functions)"}}
+{"id": "C019-J3-R3", "input": {"cv": "C019", "job": "J3", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "BI dashboards"}}
+{"id": "C019-J3-R4", "input": {"cv": "C019", "job": "J3", "kind": "required", "number": 4, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Data analysis with Python (pandas) or R"}}
+{"id": "C019-J3-R5", "input": {"cv": "C019", "job": "J3", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Statistics: hypothesis testing and A/B testing"}}
+{"id": "C019-J3-R6", "input": {"cv": "C019", "job": "J3", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Communicating insights to non-technical stakeholders"}}
+{"id": "C019-J3-R7", "input": {"cv": "C019", "job": "J3", "kind": "required", "number": 7, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Bachelor's in Statistics, Economics, Mathematics, CS or related"}}
+{"id": "C019-J3-P1", "input": {"cv": "C019", "job": "J3", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Cloud data warehouse"}}
+{"id": "C019-J3-P2", "input": {"cv": "C019", "job": "J3", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "dbt"}}
+{"id": "C019-J3-P3", "input": {"cv": "C019", "job": "J3", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Demand forecasting or time-series analysis"}}
+{"id": "C019-J3-P4", "input": {"cv": "C019", "job": "J3", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Advanced Excel"}}
+{"id": "C019-J3-P5", "input": {"cv": "C019", "job": "J3", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Retail or e-commerce experience"}}
+{"id": "C023-J1-R1", "input": {"cv": "C023", "job": "J1", "kind": "required", "number": 1, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "3+ years building ML or NLP systems professionally"}}
+{"id": "C023-J1-R2", "input": {"cv": "C023", "job": "J1", "kind": "required", "number": 2, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C023-J1-R3", "input": {"cv": "C023", "job": "J1", "kind": "required", "number": 3, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Building LLM applications (prompting, structured outputs, tool calling)"}}
+{"id": "C023-J1-R4", "input": {"cv": "C023", "job": "J1", "kind": "required", "number": 4, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "RAG pipelines (chunking, embeddings, vector search)"}}
+{"id": "C023-J1-R5", "input": {"cv": "C023", "job": "J1", "kind": "required", "number": 5, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Deep learning framework"}}
+{"id": "C023-J1-R6", "input": {"cv": "C023", "job": "J1", "kind": "required", "number": 6, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Offline evaluation of ML/LLM systems"}}
+{"id": "C023-J1-R7", "input": {"cv": "C023", "job": "J1", "kind": "required", "number": 7, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Docker / deploying models as services"}}
+{"id": "C023-J1-R8", "input": {"cv": "C023", "job": "J1", "kind": "required", "number": 8, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS, Engineering, Mathematics or related, or equivalent experience"}}
+{"id": "C023-J1-P1", "input": {"cv": "C023", "job": "J1", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Fine-tuning language models"}}
+{"id": "C023-J1-P2", "input": {"cv": "C023", "job": "J1", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Vector databases"}}
+{"id": "C023-J1-P3", "input": {"cv": "C023", "job": "J1", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Model serving and inference optimisation"}}
+{"id": "C023-J1-P4", "input": {"cv": "C023", "job": "J1", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Major cloud provider"}}
+{"id": "C023-J1-P5", "input": {"cv": "C023", "job": "J1", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Master's in ML, CS or related"}}
+{"id": "C023-J2-R1", "input": {"cv": "C023", "job": "J2", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "3+ years of professional backend development"}}
+{"id": "C023-J2-R2", "input": {"cv": "C023", "job": "J2", "kind": "required", "number": 2, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C023-J2-R3", "input": {"cv": "C023", "job": "J2", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "REST APIs with FastAPI or similar framework"}}
+{"id": "C023-J2-R4", "input": {"cv": "C023", "job": "J2", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Relational database design and SQL"}}
+{"id": "C023-J2-R5", "input": {"cv": "C023", "job": "J2", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Docker and CI/CD"}}
+{"id": "C023-J2-R6", "input": {"cv": "C023", "job": "J2", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Automated testing"}}
+{"id": "C023-J2-R7", "input": {"cv": "C023", "job": "J2", "kind": "required", "number": 7, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Bachelor's in CS or related, or equivalent experience"}}
+{"id": "C023-J2-P1", "input": {"cv": "C023", "job": "J2", "kind": "preferred", "number": 1, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Message queues or event streaming"}}
+{"id": "C023-J2-P2", "input": {"cv": "C023", "job": "J2", "kind": "preferred", "number": 2, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Kubernetes"}}
+{"id": "C023-J2-P3", "input": {"cv": "C023", "job": "J2", "kind": "preferred", "number": 3, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "AWS"}}
+{"id": "C023-J2-P4", "input": {"cv": "C023", "job": "J2", "kind": "preferred", "number": 4, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Observability tooling"}}
+{"id": "C023-J2-P5", "input": {"cv": "C023", "job": "J2", "kind": "preferred", "number": 5, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "API security practices"}}
+{"id": "C023-J2-P6", "input": {"cv": "C023", "job": "J2", "kind": "preferred", "number": 6, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Payments or fintech background"}}
+{"id": "C023-J3-R1", "input": {"cv": "C023", "job": "J3", "kind": "required", "number": 1, "count": 7}, "expected_output": "not_met", "metadata": {"requirement": "2+ years in a data analysis role"}}
+{"id": "C023-J3-R2", "input": {"cv": "C023", "job": "J3", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Advanced SQL (joins, aggregations, window functions)"}}
+{"id": "C023-J3-R3", "input": {"cv": "C023", "job": "J3", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "BI dashboards"}}
+{"id": "C023-J3-R4", "input": {"cv": "C023", "job": "J3", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Data analysis with Python (pandas) or R"}}
+{"id": "C023-J3-R5", "input": {"cv": "C023", "job": "J3", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Statistics: hypothesis testing and A/B testing"}}
+{"id": "C023-J3-R6", "input": {"cv": "C023", "job": "J3", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Communicating insights to non-technical stakeholders"}}
+{"id": "C023-J3-R7", "input": {"cv": "C023", "job": "J3", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in Statistics, Economics, Mathematics, CS or related"}}
+{"id": "C023-J3-P1", "input": {"cv": "C023", "job": "J3", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Cloud data warehouse"}}
+{"id": "C023-J3-P2", "input": {"cv": "C023", "job": "J3", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "dbt"}}
+{"id": "C023-J3-P3", "input": {"cv": "C023", "job": "J3", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Demand forecasting or time-series analysis"}}
+{"id": "C023-J3-P4", "input": {"cv": "C023", "job": "J3", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Advanced Excel"}}
+{"id": "C023-J3-P5", "input": {"cv": "C023", "job": "J3", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Retail or e-commerce experience"}}
+{"id": "C024-J1-R1", "input": {"cv": "C024", "job": "J1", "kind": "required", "number": 1, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "3+ years building ML or NLP systems professionally"}}
+{"id": "C024-J1-R2", "input": {"cv": "C024", "job": "J1", "kind": "required", "number": 2, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C024-J1-R3", "input": {"cv": "C024", "job": "J1", "kind": "required", "number": 3, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Building LLM applications (prompting, structured outputs, tool calling)"}}
+{"id": "C024-J1-R4", "input": {"cv": "C024", "job": "J1", "kind": "required", "number": 4, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "RAG pipelines (chunking, embeddings, vector search)"}}
+{"id": "C024-J1-R5", "input": {"cv": "C024", "job": "J1", "kind": "required", "number": 5, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Deep learning framework"}}
+{"id": "C024-J1-R6", "input": {"cv": "C024", "job": "J1", "kind": "required", "number": 6, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Offline evaluation of ML/LLM systems"}}
+{"id": "C024-J1-R7", "input": {"cv": "C024", "job": "J1", "kind": "required", "number": 7, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Docker / deploying models as services"}}
+{"id": "C024-J1-R8", "input": {"cv": "C024", "job": "J1", "kind": "required", "number": 8, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS, Engineering, Mathematics or related, or equivalent experience"}}
+{"id": "C024-J1-P1", "input": {"cv": "C024", "job": "J1", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Fine-tuning language models"}}
+{"id": "C024-J1-P2", "input": {"cv": "C024", "job": "J1", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Vector databases"}}
+{"id": "C024-J1-P3", "input": {"cv": "C024", "job": "J1", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Model serving and inference optimisation"}}
+{"id": "C024-J1-P4", "input": {"cv": "C024", "job": "J1", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Major cloud provider"}}
+{"id": "C024-J1-P5", "input": {"cv": "C024", "job": "J1", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Master's in ML, CS or related"}}
+{"id": "C024-J2-R1", "input": {"cv": "C024", "job": "J2", "kind": "required", "number": 1, "count": 7}, "expected_output": "met", "metadata": {"requirement": "3+ years of professional backend development"}}
+{"id": "C024-J2-R2", "input": {"cv": "C024", "job": "J2", "kind": "required", "number": 2, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C024-J2-R3", "input": {"cv": "C024", "job": "J2", "kind": "required", "number": 3, "count": 7}, "expected_output": "met", "metadata": {"requirement": "REST APIs with FastAPI or similar framework"}}
+{"id": "C024-J2-R4", "input": {"cv": "C024", "job": "J2", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Relational database design and SQL"}}
+{"id": "C024-J2-R5", "input": {"cv": "C024", "job": "J2", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Docker and CI/CD"}}
+{"id": "C024-J2-R6", "input": {"cv": "C024", "job": "J2", "kind": "required", "number": 6, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Automated testing"}}
+{"id": "C024-J2-R7", "input": {"cv": "C024", "job": "J2", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS or related, or equivalent experience"}}
+{"id": "C024-J2-P1", "input": {"cv": "C024", "job": "J2", "kind": "preferred", "number": 1, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Message queues or event streaming"}}
+{"id": "C024-J2-P2", "input": {"cv": "C024", "job": "J2", "kind": "preferred", "number": 2, "count": 6}, "expected_output": "met", "metadata": {"requirement": "Kubernetes"}}
+{"id": "C024-J2-P3", "input": {"cv": "C024", "job": "J2", "kind": "preferred", "number": 3, "count": 6}, "expected_output": "met", "metadata": {"requirement": "AWS"}}
+{"id": "C024-J2-P4", "input": {"cv": "C024", "job": "J2", "kind": "preferred", "number": 4, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Observability tooling"}}
+{"id": "C024-J2-P5", "input": {"cv": "C024", "job": "J2", "kind": "preferred", "number": 5, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "API security practices"}}
+{"id": "C024-J2-P6", "input": {"cv": "C024", "job": "J2", "kind": "preferred", "number": 6, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Payments or fintech background"}}
+{"id": "C024-J3-R1", "input": {"cv": "C024", "job": "J3", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "2+ years in a data analysis role"}}
+{"id": "C024-J3-R2", "input": {"cv": "C024", "job": "J3", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Advanced SQL (joins, aggregations, window functions)"}}
+{"id": "C024-J3-R3", "input": {"cv": "C024", "job": "J3", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "BI dashboards"}}
+{"id": "C024-J3-R4", "input": {"cv": "C024", "job": "J3", "kind": "required", "number": 4, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Data analysis with Python (pandas) or R"}}
+{"id": "C024-J3-R5", "input": {"cv": "C024", "job": "J3", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Statistics: hypothesis testing and A/B testing"}}
+{"id": "C024-J3-R6", "input": {"cv": "C024", "job": "J3", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Communicating insights to non-technical stakeholders"}}
+{"id": "C024-J3-R7", "input": {"cv": "C024", "job": "J3", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in Statistics, Economics, Mathematics, CS or related"}}
+{"id": "C024-J3-P1", "input": {"cv": "C024", "job": "J3", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Cloud data warehouse"}}
+{"id": "C024-J3-P2", "input": {"cv": "C024", "job": "J3", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "dbt"}}
+{"id": "C024-J3-P3", "input": {"cv": "C024", "job": "J3", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Demand forecasting or time-series analysis"}}
+{"id": "C024-J3-P4", "input": {"cv": "C024", "job": "J3", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Advanced Excel"}}
+{"id": "C024-J3-P5", "input": {"cv": "C024", "job": "J3", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Retail or e-commerce experience"}}
+{"id": "C028-J1-R1", "input": {"cv": "C028", "job": "J1", "kind": "required", "number": 1, "count": 8}, "expected_output": "met", "metadata": {"requirement": "3+ years building ML or NLP systems professionally"}}
+{"id": "C028-J1-R2", "input": {"cv": "C028", "job": "J1", "kind": "required", "number": 2, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C028-J1-R3", "input": {"cv": "C028", "job": "J1", "kind": "required", "number": 3, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Building LLM applications (prompting, structured outputs, tool calling)"}}
+{"id": "C028-J1-R4", "input": {"cv": "C028", "job": "J1", "kind": "required", "number": 4, "count": 8}, "expected_output": "met", "metadata": {"requirement": "RAG pipelines (chunking, embeddings, vector search)"}}
+{"id": "C028-J1-R5", "input": {"cv": "C028", "job": "J1", "kind": "required", "number": 5, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Deep learning framework"}}
+{"id": "C028-J1-R6", "input": {"cv": "C028", "job": "J1", "kind": "required", "number": 6, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Offline evaluation of ML/LLM systems"}}
+{"id": "C028-J1-R7", "input": {"cv": "C028", "job": "J1", "kind": "required", "number": 7, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Docker / deploying models as services"}}
+{"id": "C028-J1-R8", "input": {"cv": "C028", "job": "J1", "kind": "required", "number": 8, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS, Engineering, Mathematics or related, or equivalent experience"}}
+{"id": "C028-J1-P1", "input": {"cv": "C028", "job": "J1", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Fine-tuning language models"}}
+{"id": "C028-J1-P2", "input": {"cv": "C028", "job": "J1", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Vector databases"}}
+{"id": "C028-J1-P3", "input": {"cv": "C028", "job": "J1", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Model serving and inference optimisation"}}
+{"id": "C028-J1-P4", "input": {"cv": "C028", "job": "J1", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Major cloud provider"}}
+{"id": "C028-J1-P5", "input": {"cv": "C028", "job": "J1", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Master's in ML, CS or related"}}
+{"id": "C028-J2-R1", "input": {"cv": "C028", "job": "J2", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "3+ years of professional backend development"}}
+{"id": "C028-J2-R2", "input": {"cv": "C028", "job": "J2", "kind": "required", "number": 2, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C028-J2-R3", "input": {"cv": "C028", "job": "J2", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "REST APIs with FastAPI or similar framework"}}
+{"id": "C028-J2-R4", "input": {"cv": "C028", "job": "J2", "kind": "required", "number": 4, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Relational database design and SQL"}}
+{"id": "C028-J2-R5", "input": {"cv": "C028", "job": "J2", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Docker and CI/CD"}}
+{"id": "C028-J2-R6", "input": {"cv": "C028", "job": "J2", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Automated testing"}}
+{"id": "C028-J2-R7", "input": {"cv": "C028", "job": "J2", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS or related, or equivalent experience"}}
+{"id": "C028-J2-P1", "input": {"cv": "C028", "job": "J2", "kind": "preferred", "number": 1, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Message queues or event streaming"}}
+{"id": "C028-J2-P2", "input": {"cv": "C028", "job": "J2", "kind": "preferred", "number": 2, "count": 6}, "expected_output": "met", "metadata": {"requirement": "Kubernetes"}}
+{"id": "C028-J2-P3", "input": {"cv": "C028", "job": "J2", "kind": "preferred", "number": 3, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "AWS"}}
+{"id": "C028-J2-P4", "input": {"cv": "C028", "job": "J2", "kind": "preferred", "number": 4, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Observability tooling"}}
+{"id": "C028-J2-P5", "input": {"cv": "C028", "job": "J2", "kind": "preferred", "number": 5, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "API security practices"}}
+{"id": "C028-J2-P6", "input": {"cv": "C028", "job": "J2", "kind": "preferred", "number": 6, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Payments or fintech background"}}
+{"id": "C028-J3-R1", "input": {"cv": "C028", "job": "J3", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "2+ years in a data analysis role"}}
+{"id": "C028-J3-R2", "input": {"cv": "C028", "job": "J3", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Advanced SQL (joins, aggregations, window functions)"}}
+{"id": "C028-J3-R3", "input": {"cv": "C028", "job": "J3", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "BI dashboards"}}
+{"id": "C028-J3-R4", "input": {"cv": "C028", "job": "J3", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Data analysis with Python (pandas) or R"}}
+{"id": "C028-J3-R5", "input": {"cv": "C028", "job": "J3", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Statistics: hypothesis testing and A/B testing"}}
+{"id": "C028-J3-R6", "input": {"cv": "C028", "job": "J3", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Communicating insights to non-technical stakeholders"}}
+{"id": "C028-J3-R7", "input": {"cv": "C028", "job": "J3", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in Statistics, Economics, Mathematics, CS or related"}}
+{"id": "C028-J3-P1", "input": {"cv": "C028", "job": "J3", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Cloud data warehouse"}}
+{"id": "C028-J3-P2", "input": {"cv": "C028", "job": "J3", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "dbt"}}
+{"id": "C028-J3-P3", "input": {"cv": "C028", "job": "J3", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Demand forecasting or time-series analysis"}}
+{"id": "C028-J3-P4", "input": {"cv": "C028", "job": "J3", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Advanced Excel"}}
+{"id": "C028-J3-P5", "input": {"cv": "C028", "job": "J3", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Retail or e-commerce experience"}}
+{"id": "C029-J1-R1", "input": {"cv": "C029", "job": "J1", "kind": "required", "number": 1, "count": 8}, "expected_output": "met", "metadata": {"requirement": "3+ years building ML or NLP systems professionally"}}
+{"id": "C029-J1-R2", "input": {"cv": "C029", "job": "J1", "kind": "required", "number": 2, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C029-J1-R3", "input": {"cv": "C029", "job": "J1", "kind": "required", "number": 3, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Building LLM applications (prompting, structured outputs, tool calling)"}}
+{"id": "C029-J1-R4", "input": {"cv": "C029", "job": "J1", "kind": "required", "number": 4, "count": 8}, "expected_output": "met", "metadata": {"requirement": "RAG pipelines (chunking, embeddings, vector search)"}}
+{"id": "C029-J1-R5", "input": {"cv": "C029", "job": "J1", "kind": "required", "number": 5, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Deep learning framework"}}
+{"id": "C029-J1-R6", "input": {"cv": "C029", "job": "J1", "kind": "required", "number": 6, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Offline evaluation of ML/LLM systems"}}
+{"id": "C029-J1-R7", "input": {"cv": "C029", "job": "J1", "kind": "required", "number": 7, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Docker / deploying models as services"}}
+{"id": "C029-J1-R8", "input": {"cv": "C029", "job": "J1", "kind": "required", "number": 8, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS, Engineering, Mathematics or related, or equivalent experience"}}
+{"id": "C029-J1-P1", "input": {"cv": "C029", "job": "J1", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Fine-tuning language models"}}
+{"id": "C029-J1-P2", "input": {"cv": "C029", "job": "J1", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Vector databases"}}
+{"id": "C029-J1-P3", "input": {"cv": "C029", "job": "J1", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Model serving and inference optimisation"}}
+{"id": "C029-J1-P4", "input": {"cv": "C029", "job": "J1", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Major cloud provider"}}
+{"id": "C029-J1-P5", "input": {"cv": "C029", "job": "J1", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Master's in ML, CS or related"}}
+{"id": "C029-J2-R1", "input": {"cv": "C029", "job": "J2", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "3+ years of professional backend development"}}
+{"id": "C029-J2-R2", "input": {"cv": "C029", "job": "J2", "kind": "required", "number": 2, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C029-J2-R3", "input": {"cv": "C029", "job": "J2", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "REST APIs with FastAPI or similar framework"}}
+{"id": "C029-J2-R4", "input": {"cv": "C029", "job": "J2", "kind": "required", "number": 4, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Relational database design and SQL"}}
+{"id": "C029-J2-R5", "input": {"cv": "C029", "job": "J2", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Docker and CI/CD"}}
+{"id": "C029-J2-R6", "input": {"cv": "C029", "job": "J2", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Automated testing"}}
+{"id": "C029-J2-R7", "input": {"cv": "C029", "job": "J2", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS or related, or equivalent experience"}}
+{"id": "C029-J2-P1", "input": {"cv": "C029", "job": "J2", "kind": "preferred", "number": 1, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Message queues or event streaming"}}
+{"id": "C029-J2-P2", "input": {"cv": "C029", "job": "J2", "kind": "preferred", "number": 2, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Kubernetes"}}
+{"id": "C029-J2-P3", "input": {"cv": "C029", "job": "J2", "kind": "preferred", "number": 3, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "AWS"}}
+{"id": "C029-J2-P4", "input": {"cv": "C029", "job": "J2", "kind": "preferred", "number": 4, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Observability tooling"}}
+{"id": "C029-J2-P5", "input": {"cv": "C029", "job": "J2", "kind": "preferred", "number": 5, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "API security practices"}}
+{"id": "C029-J2-P6", "input": {"cv": "C029", "job": "J2", "kind": "preferred", "number": 6, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Payments or fintech background"}}
+{"id": "C029-J3-R1", "input": {"cv": "C029", "job": "J3", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "2+ years in a data analysis role"}}
+{"id": "C029-J3-R2", "input": {"cv": "C029", "job": "J3", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Advanced SQL (joins, aggregations, window functions)"}}
+{"id": "C029-J3-R3", "input": {"cv": "C029", "job": "J3", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "BI dashboards"}}
+{"id": "C029-J3-R4", "input": {"cv": "C029", "job": "J3", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Data analysis with Python (pandas) or R"}}
+{"id": "C029-J3-R5", "input": {"cv": "C029", "job": "J3", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Statistics: hypothesis testing and A/B testing"}}
+{"id": "C029-J3-R6", "input": {"cv": "C029", "job": "J3", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Communicating insights to non-technical stakeholders"}}
+{"id": "C029-J3-R7", "input": {"cv": "C029", "job": "J3", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in Statistics, Economics, Mathematics, CS or related"}}
+{"id": "C029-J3-P1", "input": {"cv": "C029", "job": "J3", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Cloud data warehouse"}}
+{"id": "C029-J3-P2", "input": {"cv": "C029", "job": "J3", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "dbt"}}
+{"id": "C029-J3-P3", "input": {"cv": "C029", "job": "J3", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Demand forecasting or time-series analysis"}}
+{"id": "C029-J3-P4", "input": {"cv": "C029", "job": "J3", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Advanced Excel"}}
+{"id": "C029-J3-P5", "input": {"cv": "C029", "job": "J3", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Retail or e-commerce experience"}}
+{"id": "C031-J1-R1", "input": {"cv": "C031", "job": "J1", "kind": "required", "number": 1, "count": 8}, "expected_output": "met", "metadata": {"requirement": "3+ years building ML or NLP systems professionally"}}
+{"id": "C031-J1-R2", "input": {"cv": "C031", "job": "J1", "kind": "required", "number": 2, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C031-J1-R3", "input": {"cv": "C031", "job": "J1", "kind": "required", "number": 3, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Building LLM applications (prompting, structured outputs, tool calling)"}}
+{"id": "C031-J1-R4", "input": {"cv": "C031", "job": "J1", "kind": "required", "number": 4, "count": 8}, "expected_output": "met", "metadata": {"requirement": "RAG pipelines (chunking, embeddings, vector search)"}}
+{"id": "C031-J1-R5", "input": {"cv": "C031", "job": "J1", "kind": "required", "number": 5, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Deep learning framework"}}
+{"id": "C031-J1-R6", "input": {"cv": "C031", "job": "J1", "kind": "required", "number": 6, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Offline evaluation of ML/LLM systems"}}
+{"id": "C031-J1-R7", "input": {"cv": "C031", "job": "J1", "kind": "required", "number": 7, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Docker / deploying models as services"}}
+{"id": "C031-J1-R8", "input": {"cv": "C031", "job": "J1", "kind": "required", "number": 8, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS, Engineering, Mathematics or related, or equivalent experience"}}
+{"id": "C031-J1-P1", "input": {"cv": "C031", "job": "J1", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Fine-tuning language models"}}
+{"id": "C031-J1-P2", "input": {"cv": "C031", "job": "J1", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Vector databases"}}
+{"id": "C031-J1-P3", "input": {"cv": "C031", "job": "J1", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Model serving and inference optimisation"}}
+{"id": "C031-J1-P4", "input": {"cv": "C031", "job": "J1", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Major cloud provider"}}
+{"id": "C031-J1-P5", "input": {"cv": "C031", "job": "J1", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Master's in ML, CS or related"}}
+{"id": "C031-J2-R1", "input": {"cv": "C031", "job": "J2", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "3+ years of professional backend development"}}
+{"id": "C031-J2-R2", "input": {"cv": "C031", "job": "J2", "kind": "required", "number": 2, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C031-J2-R3", "input": {"cv": "C031", "job": "J2", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "REST APIs with FastAPI or similar framework"}}
+{"id": "C031-J2-R4", "input": {"cv": "C031", "job": "J2", "kind": "required", "number": 4, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Relational database design and SQL"}}
+{"id": "C031-J2-R5", "input": {"cv": "C031", "job": "J2", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Docker and CI/CD"}}
+{"id": "C031-J2-R6", "input": {"cv": "C031", "job": "J2", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Automated testing"}}
+{"id": "C031-J2-R7", "input": {"cv": "C031", "job": "J2", "kind": "required", "number": 7, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Bachelor's in CS or related, or equivalent experience"}}
+{"id": "C031-J2-P1", "input": {"cv": "C031", "job": "J2", "kind": "preferred", "number": 1, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Message queues or event streaming"}}
+{"id": "C031-J2-P2", "input": {"cv": "C031", "job": "J2", "kind": "preferred", "number": 2, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Kubernetes"}}
+{"id": "C031-J2-P3", "input": {"cv": "C031", "job": "J2", "kind": "preferred", "number": 3, "count": 6}, "expected_output": "met", "metadata": {"requirement": "AWS"}}
+{"id": "C031-J2-P4", "input": {"cv": "C031", "job": "J2", "kind": "preferred", "number": 4, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Observability tooling"}}
+{"id": "C031-J2-P5", "input": {"cv": "C031", "job": "J2", "kind": "preferred", "number": 5, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "API security practices"}}
+{"id": "C031-J2-P6", "input": {"cv": "C031", "job": "J2", "kind": "preferred", "number": 6, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Payments or fintech background"}}
+{"id": "C031-J3-R1", "input": {"cv": "C031", "job": "J3", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "2+ years in a data analysis role"}}
+{"id": "C031-J3-R2", "input": {"cv": "C031", "job": "J3", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Advanced SQL (joins, aggregations, window functions)"}}
+{"id": "C031-J3-R3", "input": {"cv": "C031", "job": "J3", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "BI dashboards"}}
+{"id": "C031-J3-R4", "input": {"cv": "C031", "job": "J3", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Data analysis with Python (pandas) or R"}}
+{"id": "C031-J3-R5", "input": {"cv": "C031", "job": "J3", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Statistics: hypothesis testing and A/B testing"}}
+{"id": "C031-J3-R6", "input": {"cv": "C031", "job": "J3", "kind": "required", "number": 6, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Communicating insights to non-technical stakeholders"}}
+{"id": "C031-J3-R7", "input": {"cv": "C031", "job": "J3", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in Statistics, Economics, Mathematics, CS or related"}}
+{"id": "C031-J3-P1", "input": {"cv": "C031", "job": "J3", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Cloud data warehouse"}}
+{"id": "C031-J3-P2", "input": {"cv": "C031", "job": "J3", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "dbt"}}
+{"id": "C031-J3-P3", "input": {"cv": "C031", "job": "J3", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Demand forecasting or time-series analysis"}}
+{"id": "C031-J3-P4", "input": {"cv": "C031", "job": "J3", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Advanced Excel"}}
+{"id": "C031-J3-P5", "input": {"cv": "C031", "job": "J3", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Retail or e-commerce experience"}}
+{"id": "C032-J1-R1", "input": {"cv": "C032", "job": "J1", "kind": "required", "number": 1, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "3+ years building ML or NLP systems professionally"}}
+{"id": "C032-J1-R2", "input": {"cv": "C032", "job": "J1", "kind": "required", "number": 2, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Python"}}
+{"id": "C032-J1-R3", "input": {"cv": "C032", "job": "J1", "kind": "required", "number": 3, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Building LLM applications (prompting, structured outputs, tool calling)"}}
+{"id": "C032-J1-R4", "input": {"cv": "C032", "job": "J1", "kind": "required", "number": 4, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "RAG pipelines (chunking, embeddings, vector search)"}}
+{"id": "C032-J1-R5", "input": {"cv": "C032", "job": "J1", "kind": "required", "number": 5, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Deep learning framework"}}
+{"id": "C032-J1-R6", "input": {"cv": "C032", "job": "J1", "kind": "required", "number": 6, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Offline evaluation of ML/LLM systems"}}
+{"id": "C032-J1-R7", "input": {"cv": "C032", "job": "J1", "kind": "required", "number": 7, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Docker / deploying models as services"}}
+{"id": "C032-J1-R8", "input": {"cv": "C032", "job": "J1", "kind": "required", "number": 8, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS, Engineering, Mathematics or related, or equivalent experience"}}
+{"id": "C032-J1-P1", "input": {"cv": "C032", "job": "J1", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Fine-tuning language models"}}
+{"id": "C032-J1-P2", "input": {"cv": "C032", "job": "J1", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Vector databases"}}
+{"id": "C032-J1-P3", "input": {"cv": "C032", "job": "J1", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Model serving and inference optimisation"}}
+{"id": "C032-J1-P4", "input": {"cv": "C032", "job": "J1", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Major cloud provider"}}
+{"id": "C032-J1-P5", "input": {"cv": "C032", "job": "J1", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Master's in ML, CS or related"}}
+{"id": "C032-J2-R1", "input": {"cv": "C032", "job": "J2", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "3+ years of professional backend development"}}
+{"id": "C032-J2-R2", "input": {"cv": "C032", "job": "J2", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Python"}}
+{"id": "C032-J2-R3", "input": {"cv": "C032", "job": "J2", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "REST APIs with FastAPI or similar framework"}}
+{"id": "C032-J2-R4", "input": {"cv": "C032", "job": "J2", "kind": "required", "number": 4, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Relational database design and SQL"}}
+{"id": "C032-J2-R5", "input": {"cv": "C032", "job": "J2", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Docker and CI/CD"}}
+{"id": "C032-J2-R6", "input": {"cv": "C032", "job": "J2", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Automated testing"}}
+{"id": "C032-J2-R7", "input": {"cv": "C032", "job": "J2", "kind": "required", "number": 7, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Bachelor's in CS or related, or equivalent experience"}}
+{"id": "C032-J2-P1", "input": {"cv": "C032", "job": "J2", "kind": "preferred", "number": 1, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Message queues or event streaming"}}
+{"id": "C032-J2-P2", "input": {"cv": "C032", "job": "J2", "kind": "preferred", "number": 2, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Kubernetes"}}
+{"id": "C032-J2-P3", "input": {"cv": "C032", "job": "J2", "kind": "preferred", "number": 3, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "AWS"}}
+{"id": "C032-J2-P4", "input": {"cv": "C032", "job": "J2", "kind": "preferred", "number": 4, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Observability tooling"}}
+{"id": "C032-J2-P5", "input": {"cv": "C032", "job": "J2", "kind": "preferred", "number": 5, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "API security practices"}}
+{"id": "C032-J2-P6", "input": {"cv": "C032", "job": "J2", "kind": "preferred", "number": 6, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Payments or fintech background"}}
+{"id": "C032-J3-R1", "input": {"cv": "C032", "job": "J3", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "2+ years in a data analysis role"}}
+{"id": "C032-J3-R2", "input": {"cv": "C032", "job": "J3", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Advanced SQL (joins, aggregations, window functions)"}}
+{"id": "C032-J3-R3", "input": {"cv": "C032", "job": "J3", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "BI dashboards"}}
+{"id": "C032-J3-R4", "input": {"cv": "C032", "job": "J3", "kind": "required", "number": 4, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Data analysis with Python (pandas) or R"}}
+{"id": "C032-J3-R5", "input": {"cv": "C032", "job": "J3", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Statistics: hypothesis testing and A/B testing"}}
+{"id": "C032-J3-R6", "input": {"cv": "C032", "job": "J3", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Communicating insights to non-technical stakeholders"}}
+{"id": "C032-J3-R7", "input": {"cv": "C032", "job": "J3", "kind": "required", "number": 7, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Bachelor's in Statistics, Economics, Mathematics, CS or related"}}
+{"id": "C032-J3-P1", "input": {"cv": "C032", "job": "J3", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Cloud data warehouse"}}
+{"id": "C032-J3-P2", "input": {"cv": "C032", "job": "J3", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "dbt"}}
+{"id": "C032-J3-P3", "input": {"cv": "C032", "job": "J3", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Demand forecasting or time-series analysis"}}
+{"id": "C032-J3-P4", "input": {"cv": "C032", "job": "J3", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Advanced Excel"}}
+{"id": "C032-J3-P5", "input": {"cv": "C032", "job": "J3", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Retail or e-commerce experience"}}
+{"id": "C033-J1-R1", "input": {"cv": "C033", "job": "J1", "kind": "required", "number": 1, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "3+ years building ML or NLP systems professionally"}}
+{"id": "C033-J1-R2", "input": {"cv": "C033", "job": "J1", "kind": "required", "number": 2, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C033-J1-R3", "input": {"cv": "C033", "job": "J1", "kind": "required", "number": 3, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Building LLM applications (prompting, structured outputs, tool calling)"}}
+{"id": "C033-J1-R4", "input": {"cv": "C033", "job": "J1", "kind": "required", "number": 4, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "RAG pipelines (chunking, embeddings, vector search)"}}
+{"id": "C033-J1-R5", "input": {"cv": "C033", "job": "J1", "kind": "required", "number": 5, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Deep learning framework"}}
+{"id": "C033-J1-R6", "input": {"cv": "C033", "job": "J1", "kind": "required", "number": 6, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Offline evaluation of ML/LLM systems"}}
+{"id": "C033-J1-R7", "input": {"cv": "C033", "job": "J1", "kind": "required", "number": 7, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Docker / deploying models as services"}}
+{"id": "C033-J1-R8", "input": {"cv": "C033", "job": "J1", "kind": "required", "number": 8, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS, Engineering, Mathematics or related, or equivalent experience"}}
+{"id": "C033-J1-P1", "input": {"cv": "C033", "job": "J1", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Fine-tuning language models"}}
+{"id": "C033-J1-P2", "input": {"cv": "C033", "job": "J1", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Vector databases"}}
+{"id": "C033-J1-P3", "input": {"cv": "C033", "job": "J1", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Model serving and inference optimisation"}}
+{"id": "C033-J1-P4", "input": {"cv": "C033", "job": "J1", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Major cloud provider"}}
+{"id": "C033-J1-P5", "input": {"cv": "C033", "job": "J1", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Master's in ML, CS or related"}}
+{"id": "C033-J2-R1", "input": {"cv": "C033", "job": "J2", "kind": "required", "number": 1, "count": 7}, "expected_output": "met", "metadata": {"requirement": "3+ years of professional backend development"}}
+{"id": "C033-J2-R2", "input": {"cv": "C033", "job": "J2", "kind": "required", "number": 2, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C033-J2-R3", "input": {"cv": "C033", "job": "J2", "kind": "required", "number": 3, "count": 7}, "expected_output": "met", "metadata": {"requirement": "REST APIs with FastAPI or similar framework"}}
+{"id": "C033-J2-R4", "input": {"cv": "C033", "job": "J2", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Relational database design and SQL"}}
+{"id": "C033-J2-R5", "input": {"cv": "C033", "job": "J2", "kind": "required", "number": 5, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Docker and CI/CD"}}
+{"id": "C033-J2-R6", "input": {"cv": "C033", "job": "J2", "kind": "required", "number": 6, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Automated testing"}}
+{"id": "C033-J2-R7", "input": {"cv": "C033", "job": "J2", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS or related, or equivalent experience"}}
+{"id": "C033-J2-P1", "input": {"cv": "C033", "job": "J2", "kind": "preferred", "number": 1, "count": 6}, "expected_output": "met", "metadata": {"requirement": "Message queues or event streaming"}}
+{"id": "C033-J2-P2", "input": {"cv": "C033", "job": "J2", "kind": "preferred", "number": 2, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Kubernetes"}}
+{"id": "C033-J2-P3", "input": {"cv": "C033", "job": "J2", "kind": "preferred", "number": 3, "count": 6}, "expected_output": "met", "metadata": {"requirement": "AWS"}}
+{"id": "C033-J2-P4", "input": {"cv": "C033", "job": "J2", "kind": "preferred", "number": 4, "count": 6}, "expected_output": "met", "metadata": {"requirement": "Observability tooling"}}
+{"id": "C033-J2-P5", "input": {"cv": "C033", "job": "J2", "kind": "preferred", "number": 5, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "API security practices"}}
+{"id": "C033-J2-P6", "input": {"cv": "C033", "job": "J2", "kind": "preferred", "number": 6, "count": 6}, "expected_output": "met", "metadata": {"requirement": "Payments or fintech background"}}
+{"id": "C033-J3-R1", "input": {"cv": "C033", "job": "J3", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "2+ years in a data analysis role"}}
+{"id": "C033-J3-R2", "input": {"cv": "C033", "job": "J3", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Advanced SQL (joins, aggregations, window functions)"}}
+{"id": "C033-J3-R3", "input": {"cv": "C033", "job": "J3", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "BI dashboards"}}
+{"id": "C033-J3-R4", "input": {"cv": "C033", "job": "J3", "kind": "required", "number": 4, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Data analysis with Python (pandas) or R"}}
+{"id": "C033-J3-R5", "input": {"cv": "C033", "job": "J3", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Statistics: hypothesis testing and A/B testing"}}
+{"id": "C033-J3-R6", "input": {"cv": "C033", "job": "J3", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Communicating insights to non-technical stakeholders"}}
+{"id": "C033-J3-R7", "input": {"cv": "C033", "job": "J3", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in Statistics, Economics, Mathematics, CS or related"}}
+{"id": "C033-J3-P1", "input": {"cv": "C033", "job": "J3", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Cloud data warehouse"}}
+{"id": "C033-J3-P2", "input": {"cv": "C033", "job": "J3", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "dbt"}}
+{"id": "C033-J3-P3", "input": {"cv": "C033", "job": "J3", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Demand forecasting or time-series analysis"}}
+{"id": "C033-J3-P4", "input": {"cv": "C033", "job": "J3", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Advanced Excel"}}
+{"id": "C033-J3-P5", "input": {"cv": "C033", "job": "J3", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Retail or e-commerce experience"}}
+{"id": "C034-J1-R1", "input": {"cv": "C034", "job": "J1", "kind": "required", "number": 1, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "3+ years building ML or NLP systems professionally"}}
+{"id": "C034-J1-R2", "input": {"cv": "C034", "job": "J1", "kind": "required", "number": 2, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Python"}}
+{"id": "C034-J1-R3", "input": {"cv": "C034", "job": "J1", "kind": "required", "number": 3, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Building LLM applications (prompting, structured outputs, tool calling)"}}
+{"id": "C034-J1-R4", "input": {"cv": "C034", "job": "J1", "kind": "required", "number": 4, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "RAG pipelines (chunking, embeddings, vector search)"}}
+{"id": "C034-J1-R5", "input": {"cv": "C034", "job": "J1", "kind": "required", "number": 5, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Deep learning framework"}}
+{"id": "C034-J1-R6", "input": {"cv": "C034", "job": "J1", "kind": "required", "number": 6, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Offline evaluation of ML/LLM systems"}}
+{"id": "C034-J1-R7", "input": {"cv": "C034", "job": "J1", "kind": "required", "number": 7, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Docker / deploying models as services"}}
+{"id": "C034-J1-R8", "input": {"cv": "C034", "job": "J1", "kind": "required", "number": 8, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS, Engineering, Mathematics or related, or equivalent experience"}}
+{"id": "C034-J1-P1", "input": {"cv": "C034", "job": "J1", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Fine-tuning language models"}}
+{"id": "C034-J1-P2", "input": {"cv": "C034", "job": "J1", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Vector databases"}}
+{"id": "C034-J1-P3", "input": {"cv": "C034", "job": "J1", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Model serving and inference optimisation"}}
+{"id": "C034-J1-P4", "input": {"cv": "C034", "job": "J1", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Major cloud provider"}}
+{"id": "C034-J1-P5", "input": {"cv": "C034", "job": "J1", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Master's in ML, CS or related"}}
+{"id": "C034-J2-R1", "input": {"cv": "C034", "job": "J2", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "3+ years of professional backend development"}}
+{"id": "C034-J2-R2", "input": {"cv": "C034", "job": "J2", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Python"}}
+{"id": "C034-J2-R3", "input": {"cv": "C034", "job": "J2", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "REST APIs with FastAPI or similar framework"}}
+{"id": "C034-J2-R4", "input": {"cv": "C034", "job": "J2", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Relational database design and SQL"}}
+{"id": "C034-J2-R5", "input": {"cv": "C034", "job": "J2", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Docker and CI/CD"}}
+{"id": "C034-J2-R6", "input": {"cv": "C034", "job": "J2", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Automated testing"}}
+{"id": "C034-J2-R7", "input": {"cv": "C034", "job": "J2", "kind": "required", "number": 7, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Bachelor's in CS or related, or equivalent experience"}}
+{"id": "C034-J2-P1", "input": {"cv": "C034", "job": "J2", "kind": "preferred", "number": 1, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Message queues or event streaming"}}
+{"id": "C034-J2-P2", "input": {"cv": "C034", "job": "J2", "kind": "preferred", "number": 2, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Kubernetes"}}
+{"id": "C034-J2-P3", "input": {"cv": "C034", "job": "J2", "kind": "preferred", "number": 3, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "AWS"}}
+{"id": "C034-J2-P4", "input": {"cv": "C034", "job": "J2", "kind": "preferred", "number": 4, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Observability tooling"}}
+{"id": "C034-J2-P5", "input": {"cv": "C034", "job": "J2", "kind": "preferred", "number": 5, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "API security practices"}}
+{"id": "C034-J2-P6", "input": {"cv": "C034", "job": "J2", "kind": "preferred", "number": 6, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Payments or fintech background"}}
+{"id": "C034-J3-R1", "input": {"cv": "C034", "job": "J3", "kind": "required", "number": 1, "count": 7}, "expected_output": "met", "metadata": {"requirement": "2+ years in a data analysis role"}}
+{"id": "C034-J3-R2", "input": {"cv": "C034", "job": "J3", "kind": "required", "number": 2, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Advanced SQL (joins, aggregations, window functions)"}}
+{"id": "C034-J3-R3", "input": {"cv": "C034", "job": "J3", "kind": "required", "number": 3, "count": 7}, "expected_output": "met", "metadata": {"requirement": "BI dashboards"}}
+{"id": "C034-J3-R4", "input": {"cv": "C034", "job": "J3", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Data analysis with Python (pandas) or R"}}
+{"id": "C034-J3-R5", "input": {"cv": "C034", "job": "J3", "kind": "required", "number": 5, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Statistics: hypothesis testing and A/B testing"}}
+{"id": "C034-J3-R6", "input": {"cv": "C034", "job": "J3", "kind": "required", "number": 6, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Communicating insights to non-technical stakeholders"}}
+{"id": "C034-J3-R7", "input": {"cv": "C034", "job": "J3", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in Statistics, Economics, Mathematics, CS or related"}}
+{"id": "C034-J3-P1", "input": {"cv": "C034", "job": "J3", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Cloud data warehouse"}}
+{"id": "C034-J3-P2", "input": {"cv": "C034", "job": "J3", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "dbt"}}
+{"id": "C034-J3-P3", "input": {"cv": "C034", "job": "J3", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Demand forecasting or time-series analysis"}}
+{"id": "C034-J3-P4", "input": {"cv": "C034", "job": "J3", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Advanced Excel"}}
+{"id": "C034-J3-P5", "input": {"cv": "C034", "job": "J3", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Retail or e-commerce experience"}}
+{"id": "C037-J1-R1", "input": {"cv": "C037", "job": "J1", "kind": "required", "number": 1, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "3+ years building ML or NLP systems professionally"}}
+{"id": "C037-J1-R2", "input": {"cv": "C037", "job": "J1", "kind": "required", "number": 2, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C037-J1-R3", "input": {"cv": "C037", "job": "J1", "kind": "required", "number": 3, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Building LLM applications (prompting, structured outputs, tool calling)"}}
+{"id": "C037-J1-R4", "input": {"cv": "C037", "job": "J1", "kind": "required", "number": 4, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "RAG pipelines (chunking, embeddings, vector search)"}}
+{"id": "C037-J1-R5", "input": {"cv": "C037", "job": "J1", "kind": "required", "number": 5, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Deep learning framework"}}
+{"id": "C037-J1-R6", "input": {"cv": "C037", "job": "J1", "kind": "required", "number": 6, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Offline evaluation of ML/LLM systems"}}
+{"id": "C037-J1-R7", "input": {"cv": "C037", "job": "J1", "kind": "required", "number": 7, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Docker / deploying models as services"}}
+{"id": "C037-J1-R8", "input": {"cv": "C037", "job": "J1", "kind": "required", "number": 8, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Bachelor's in CS, Engineering, Mathematics or related, or equivalent experience"}}
+{"id": "C037-J1-P1", "input": {"cv": "C037", "job": "J1", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Fine-tuning language models"}}
+{"id": "C037-J1-P2", "input": {"cv": "C037", "job": "J1", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Vector databases"}}
+{"id": "C037-J1-P3", "input": {"cv": "C037", "job": "J1", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Model serving and inference optimisation"}}
+{"id": "C037-J1-P4", "input": {"cv": "C037", "job": "J1", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Major cloud provider"}}
+{"id": "C037-J1-P5", "input": {"cv": "C037", "job": "J1", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Master's in ML, CS or related"}}
+{"id": "C037-J2-R1", "input": {"cv": "C037", "job": "J2", "kind": "required", "number": 1, "count": 7}, "expected_output": "met", "metadata": {"requirement": "3+ years of professional backend development"}}
+{"id": "C037-J2-R2", "input": {"cv": "C037", "job": "J2", "kind": "required", "number": 2, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C037-J2-R3", "input": {"cv": "C037", "job": "J2", "kind": "required", "number": 3, "count": 7}, "expected_output": "met", "metadata": {"requirement": "REST APIs with FastAPI or similar framework"}}
+{"id": "C037-J2-R4", "input": {"cv": "C037", "job": "J2", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Relational database design and SQL"}}
+{"id": "C037-J2-R5", "input": {"cv": "C037", "job": "J2", "kind": "required", "number": 5, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Docker and CI/CD"}}
+{"id": "C037-J2-R6", "input": {"cv": "C037", "job": "J2", "kind": "required", "number": 6, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Automated testing"}}
+{"id": "C037-J2-R7", "input": {"cv": "C037", "job": "J2", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS or related, or equivalent experience"}}
+{"id": "C037-J2-P1", "input": {"cv": "C037", "job": "J2", "kind": "preferred", "number": 1, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Message queues or event streaming"}}
+{"id": "C037-J2-P2", "input": {"cv": "C037", "job": "J2", "kind": "preferred", "number": 2, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Kubernetes"}}
+{"id": "C037-J2-P3", "input": {"cv": "C037", "job": "J2", "kind": "preferred", "number": 3, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "AWS"}}
+{"id": "C037-J2-P4", "input": {"cv": "C037", "job": "J2", "kind": "preferred", "number": 4, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Observability tooling"}}
+{"id": "C037-J2-P5", "input": {"cv": "C037", "job": "J2", "kind": "preferred", "number": 5, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "API security practices"}}
+{"id": "C037-J2-P6", "input": {"cv": "C037", "job": "J2", "kind": "preferred", "number": 6, "count": 6}, "expected_output": "met", "metadata": {"requirement": "Payments or fintech background"}}
+{"id": "C037-J3-R1", "input": {"cv": "C037", "job": "J3", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "2+ years in a data analysis role"}}
+{"id": "C037-J3-R2", "input": {"cv": "C037", "job": "J3", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Advanced SQL (joins, aggregations, window functions)"}}
+{"id": "C037-J3-R3", "input": {"cv": "C037", "job": "J3", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "BI dashboards"}}
+{"id": "C037-J3-R4", "input": {"cv": "C037", "job": "J3", "kind": "required", "number": 4, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Data analysis with Python (pandas) or R"}}
+{"id": "C037-J3-R5", "input": {"cv": "C037", "job": "J3", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Statistics: hypothesis testing and A/B testing"}}
+{"id": "C037-J3-R6", "input": {"cv": "C037", "job": "J3", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Communicating insights to non-technical stakeholders"}}
+{"id": "C037-J3-R7", "input": {"cv": "C037", "job": "J3", "kind": "required", "number": 7, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Bachelor's in Statistics, Economics, Mathematics, CS or related"}}
+{"id": "C037-J3-P1", "input": {"cv": "C037", "job": "J3", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Cloud data warehouse"}}
+{"id": "C037-J3-P2", "input": {"cv": "C037", "job": "J3", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "dbt"}}
+{"id": "C037-J3-P3", "input": {"cv": "C037", "job": "J3", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Demand forecasting or time-series analysis"}}
+{"id": "C037-J3-P4", "input": {"cv": "C037", "job": "J3", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Advanced Excel"}}
+{"id": "C037-J3-P5", "input": {"cv": "C037", "job": "J3", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Retail or e-commerce experience"}}
+{"id": "C038-J1-R1", "input": {"cv": "C038", "job": "J1", "kind": "required", "number": 1, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "3+ years building ML or NLP systems professionally"}}
+{"id": "C038-J1-R2", "input": {"cv": "C038", "job": "J1", "kind": "required", "number": 2, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C038-J1-R3", "input": {"cv": "C038", "job": "J1", "kind": "required", "number": 3, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Building LLM applications (prompting, structured outputs, tool calling)"}}
+{"id": "C038-J1-R4", "input": {"cv": "C038", "job": "J1", "kind": "required", "number": 4, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "RAG pipelines (chunking, embeddings, vector search)"}}
+{"id": "C038-J1-R5", "input": {"cv": "C038", "job": "J1", "kind": "required", "number": 5, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Deep learning framework"}}
+{"id": "C038-J1-R6", "input": {"cv": "C038", "job": "J1", "kind": "required", "number": 6, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Offline evaluation of ML/LLM systems"}}
+{"id": "C038-J1-R7", "input": {"cv": "C038", "job": "J1", "kind": "required", "number": 7, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Docker / deploying models as services"}}
+{"id": "C038-J1-R8", "input": {"cv": "C038", "job": "J1", "kind": "required", "number": 8, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS, Engineering, Mathematics or related, or equivalent experience"}}
+{"id": "C038-J1-P1", "input": {"cv": "C038", "job": "J1", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Fine-tuning language models"}}
+{"id": "C038-J1-P2", "input": {"cv": "C038", "job": "J1", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Vector databases"}}
+{"id": "C038-J1-P3", "input": {"cv": "C038", "job": "J1", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Model serving and inference optimisation"}}
+{"id": "C038-J1-P4", "input": {"cv": "C038", "job": "J1", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Major cloud provider"}}
+{"id": "C038-J1-P5", "input": {"cv": "C038", "job": "J1", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Master's in ML, CS or related"}}
+{"id": "C038-J2-R1", "input": {"cv": "C038", "job": "J2", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "3+ years of professional backend development"}}
+{"id": "C038-J2-R2", "input": {"cv": "C038", "job": "J2", "kind": "required", "number": 2, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C038-J2-R3", "input": {"cv": "C038", "job": "J2", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "REST APIs with FastAPI or similar framework"}}
+{"id": "C038-J2-R4", "input": {"cv": "C038", "job": "J2", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Relational database design and SQL"}}
+{"id": "C038-J2-R5", "input": {"cv": "C038", "job": "J2", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Docker and CI/CD"}}
+{"id": "C038-J2-R6", "input": {"cv": "C038", "job": "J2", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Automated testing"}}
+{"id": "C038-J2-R7", "input": {"cv": "C038", "job": "J2", "kind": "required", "number": 7, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Bachelor's in CS or related, or equivalent experience"}}
+{"id": "C038-J2-P1", "input": {"cv": "C038", "job": "J2", "kind": "preferred", "number": 1, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Message queues or event streaming"}}
+{"id": "C038-J2-P2", "input": {"cv": "C038", "job": "J2", "kind": "preferred", "number": 2, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Kubernetes"}}
+{"id": "C038-J2-P3", "input": {"cv": "C038", "job": "J2", "kind": "preferred", "number": 3, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "AWS"}}
+{"id": "C038-J2-P4", "input": {"cv": "C038", "job": "J2", "kind": "preferred", "number": 4, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Observability tooling"}}
+{"id": "C038-J2-P5", "input": {"cv": "C038", "job": "J2", "kind": "preferred", "number": 5, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "API security practices"}}
+{"id": "C038-J2-P6", "input": {"cv": "C038", "job": "J2", "kind": "preferred", "number": 6, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Payments or fintech background"}}
+{"id": "C038-J3-R1", "input": {"cv": "C038", "job": "J3", "kind": "required", "number": 1, "count": 7}, "expected_output": "met", "metadata": {"requirement": "2+ years in a data analysis role"}}
+{"id": "C038-J3-R2", "input": {"cv": "C038", "job": "J3", "kind": "required", "number": 2, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Advanced SQL (joins, aggregations, window functions)"}}
+{"id": "C038-J3-R3", "input": {"cv": "C038", "job": "J3", "kind": "required", "number": 3, "count": 7}, "expected_output": "met", "metadata": {"requirement": "BI dashboards"}}
+{"id": "C038-J3-R4", "input": {"cv": "C038", "job": "J3", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Data analysis with Python (pandas) or R"}}
+{"id": "C038-J3-R5", "input": {"cv": "C038", "job": "J3", "kind": "required", "number": 5, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Statistics: hypothesis testing and A/B testing"}}
+{"id": "C038-J3-R6", "input": {"cv": "C038", "job": "J3", "kind": "required", "number": 6, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Communicating insights to non-technical stakeholders"}}
+{"id": "C038-J3-R7", "input": {"cv": "C038", "job": "J3", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in Statistics, Economics, Mathematics, CS or related"}}
+{"id": "C038-J3-P1", "input": {"cv": "C038", "job": "J3", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Cloud data warehouse"}}
+{"id": "C038-J3-P2", "input": {"cv": "C038", "job": "J3", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "dbt"}}
+{"id": "C038-J3-P3", "input": {"cv": "C038", "job": "J3", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Demand forecasting or time-series analysis"}}
+{"id": "C038-J3-P4", "input": {"cv": "C038", "job": "J3", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Advanced Excel"}}
+{"id": "C038-J3-P5", "input": {"cv": "C038", "job": "J3", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Retail or e-commerce experience"}}
+{"id": "C043-J1-R1", "input": {"cv": "C043", "job": "J1", "kind": "required", "number": 1, "count": 8}, "expected_output": "met", "metadata": {"requirement": "3+ years building ML or NLP systems professionally"}}
+{"id": "C043-J1-R2", "input": {"cv": "C043", "job": "J1", "kind": "required", "number": 2, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C043-J1-R3", "input": {"cv": "C043", "job": "J1", "kind": "required", "number": 3, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Building LLM applications (prompting, structured outputs, tool calling)"}}
+{"id": "C043-J1-R4", "input": {"cv": "C043", "job": "J1", "kind": "required", "number": 4, "count": 8}, "expected_output": "met", "metadata": {"requirement": "RAG pipelines (chunking, embeddings, vector search)"}}
+{"id": "C043-J1-R5", "input": {"cv": "C043", "job": "J1", "kind": "required", "number": 5, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Deep learning framework"}}
+{"id": "C043-J1-R6", "input": {"cv": "C043", "job": "J1", "kind": "required", "number": 6, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Offline evaluation of ML/LLM systems"}}
+{"id": "C043-J1-R7", "input": {"cv": "C043", "job": "J1", "kind": "required", "number": 7, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Docker / deploying models as services"}}
+{"id": "C043-J1-R8", "input": {"cv": "C043", "job": "J1", "kind": "required", "number": 8, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS, Engineering, Mathematics or related, or equivalent experience"}}
+{"id": "C043-J1-P1", "input": {"cv": "C043", "job": "J1", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Fine-tuning language models"}}
+{"id": "C043-J1-P2", "input": {"cv": "C043", "job": "J1", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Vector databases"}}
+{"id": "C043-J1-P3", "input": {"cv": "C043", "job": "J1", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Model serving and inference optimisation"}}
+{"id": "C043-J1-P4", "input": {"cv": "C043", "job": "J1", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Major cloud provider"}}
+{"id": "C043-J1-P5", "input": {"cv": "C043", "job": "J1", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Master's in ML, CS or related"}}
+{"id": "C043-J2-R1", "input": {"cv": "C043", "job": "J2", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "3+ years of professional backend development"}}
+{"id": "C043-J2-R2", "input": {"cv": "C043", "job": "J2", "kind": "required", "number": 2, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C043-J2-R3", "input": {"cv": "C043", "job": "J2", "kind": "required", "number": 3, "count": 7}, "expected_output": "met", "metadata": {"requirement": "REST APIs with FastAPI or similar framework"}}
+{"id": "C043-J2-R4", "input": {"cv": "C043", "job": "J2", "kind": "required", "number": 4, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Relational database design and SQL"}}
+{"id": "C043-J2-R5", "input": {"cv": "C043", "job": "J2", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Docker and CI/CD"}}
+{"id": "C043-J2-R6", "input": {"cv": "C043", "job": "J2", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Automated testing"}}
+{"id": "C043-J2-R7", "input": {"cv": "C043", "job": "J2", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS or related, or equivalent experience"}}
+{"id": "C043-J2-P1", "input": {"cv": "C043", "job": "J2", "kind": "preferred", "number": 1, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Message queues or event streaming"}}
+{"id": "C043-J2-P2", "input": {"cv": "C043", "job": "J2", "kind": "preferred", "number": 2, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Kubernetes"}}
+{"id": "C043-J2-P3", "input": {"cv": "C043", "job": "J2", "kind": "preferred", "number": 3, "count": 6}, "expected_output": "met", "metadata": {"requirement": "AWS"}}
+{"id": "C043-J2-P4", "input": {"cv": "C043", "job": "J2", "kind": "preferred", "number": 4, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Observability tooling"}}
+{"id": "C043-J2-P5", "input": {"cv": "C043", "job": "J2", "kind": "preferred", "number": 5, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "API security practices"}}
+{"id": "C043-J2-P6", "input": {"cv": "C043", "job": "J2", "kind": "preferred", "number": 6, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Payments or fintech background"}}
+{"id": "C043-J3-R1", "input": {"cv": "C043", "job": "J3", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "2+ years in a data analysis role"}}
+{"id": "C043-J3-R2", "input": {"cv": "C043", "job": "J3", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Advanced SQL (joins, aggregations, window functions)"}}
+{"id": "C043-J3-R3", "input": {"cv": "C043", "job": "J3", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "BI dashboards"}}
+{"id": "C043-J3-R4", "input": {"cv": "C043", "job": "J3", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Data analysis with Python (pandas) or R"}}
+{"id": "C043-J3-R5", "input": {"cv": "C043", "job": "J3", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Statistics: hypothesis testing and A/B testing"}}
+{"id": "C043-J3-R6", "input": {"cv": "C043", "job": "J3", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Communicating insights to non-technical stakeholders"}}
+{"id": "C043-J3-R7", "input": {"cv": "C043", "job": "J3", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in Statistics, Economics, Mathematics, CS or related"}}
+{"id": "C043-J3-P1", "input": {"cv": "C043", "job": "J3", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Cloud data warehouse"}}
+{"id": "C043-J3-P2", "input": {"cv": "C043", "job": "J3", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "dbt"}}
+{"id": "C043-J3-P3", "input": {"cv": "C043", "job": "J3", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Demand forecasting or time-series analysis"}}
+{"id": "C043-J3-P4", "input": {"cv": "C043", "job": "J3", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Advanced Excel"}}
+{"id": "C043-J3-P5", "input": {"cv": "C043", "job": "J3", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Retail or e-commerce experience"}}
+{"id": "C046-J1-R1", "input": {"cv": "C046", "job": "J1", "kind": "required", "number": 1, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "3+ years building ML or NLP systems professionally"}}
+{"id": "C046-J1-R2", "input": {"cv": "C046", "job": "J1", "kind": "required", "number": 2, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C046-J1-R3", "input": {"cv": "C046", "job": "J1", "kind": "required", "number": 3, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Building LLM applications (prompting, structured outputs, tool calling)"}}
+{"id": "C046-J1-R4", "input": {"cv": "C046", "job": "J1", "kind": "required", "number": 4, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "RAG pipelines (chunking, embeddings, vector search)"}}
+{"id": "C046-J1-R5", "input": {"cv": "C046", "job": "J1", "kind": "required", "number": 5, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Deep learning framework"}}
+{"id": "C046-J1-R6", "input": {"cv": "C046", "job": "J1", "kind": "required", "number": 6, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Offline evaluation of ML/LLM systems"}}
+{"id": "C046-J1-R7", "input": {"cv": "C046", "job": "J1", "kind": "required", "number": 7, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Docker / deploying models as services"}}
+{"id": "C046-J1-R8", "input": {"cv": "C046", "job": "J1", "kind": "required", "number": 8, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS, Engineering, Mathematics or related, or equivalent experience"}}
+{"id": "C046-J1-P1", "input": {"cv": "C046", "job": "J1", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Fine-tuning language models"}}
+{"id": "C046-J1-P2", "input": {"cv": "C046", "job": "J1", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Vector databases"}}
+{"id": "C046-J1-P3", "input": {"cv": "C046", "job": "J1", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Model serving and inference optimisation"}}
+{"id": "C046-J1-P4", "input": {"cv": "C046", "job": "J1", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Major cloud provider"}}
+{"id": "C046-J1-P5", "input": {"cv": "C046", "job": "J1", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Master's in ML, CS or related"}}
+{"id": "C046-J2-R1", "input": {"cv": "C046", "job": "J2", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "3+ years of professional backend development"}}
+{"id": "C046-J2-R2", "input": {"cv": "C046", "job": "J2", "kind": "required", "number": 2, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Python"}}
+{"id": "C046-J2-R3", "input": {"cv": "C046", "job": "J2", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "REST APIs with FastAPI or similar framework"}}
+{"id": "C046-J2-R4", "input": {"cv": "C046", "job": "J2", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Relational database design and SQL"}}
+{"id": "C046-J2-R5", "input": {"cv": "C046", "job": "J2", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Docker and CI/CD"}}
+{"id": "C046-J2-R6", "input": {"cv": "C046", "job": "J2", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Automated testing"}}
+{"id": "C046-J2-R7", "input": {"cv": "C046", "job": "J2", "kind": "required", "number": 7, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Bachelor's in CS or related, or equivalent experience"}}
+{"id": "C046-J2-P1", "input": {"cv": "C046", "job": "J2", "kind": "preferred", "number": 1, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Message queues or event streaming"}}
+{"id": "C046-J2-P2", "input": {"cv": "C046", "job": "J2", "kind": "preferred", "number": 2, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Kubernetes"}}
+{"id": "C046-J2-P3", "input": {"cv": "C046", "job": "J2", "kind": "preferred", "number": 3, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "AWS"}}
+{"id": "C046-J2-P4", "input": {"cv": "C046", "job": "J2", "kind": "preferred", "number": 4, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Observability tooling"}}
+{"id": "C046-J2-P5", "input": {"cv": "C046", "job": "J2", "kind": "preferred", "number": 5, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "API security practices"}}
+{"id": "C046-J2-P6", "input": {"cv": "C046", "job": "J2", "kind": "preferred", "number": 6, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Payments or fintech background"}}
+{"id": "C046-J3-R1", "input": {"cv": "C046", "job": "J3", "kind": "required", "number": 1, "count": 7}, "expected_output": "met", "metadata": {"requirement": "2+ years in a data analysis role"}}
+{"id": "C046-J3-R2", "input": {"cv": "C046", "job": "J3", "kind": "required", "number": 2, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Advanced SQL (joins, aggregations, window functions)"}}
+{"id": "C046-J3-R3", "input": {"cv": "C046", "job": "J3", "kind": "required", "number": 3, "count": 7}, "expected_output": "met", "metadata": {"requirement": "BI dashboards"}}
+{"id": "C046-J3-R4", "input": {"cv": "C046", "job": "J3", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Data analysis with Python (pandas) or R"}}
+{"id": "C046-J3-R5", "input": {"cv": "C046", "job": "J3", "kind": "required", "number": 5, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Statistics: hypothesis testing and A/B testing"}}
+{"id": "C046-J3-R6", "input": {"cv": "C046", "job": "J3", "kind": "required", "number": 6, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Communicating insights to non-technical stakeholders"}}
+{"id": "C046-J3-R7", "input": {"cv": "C046", "job": "J3", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in Statistics, Economics, Mathematics, CS or related"}}
+{"id": "C046-J3-P1", "input": {"cv": "C046", "job": "J3", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Cloud data warehouse"}}
+{"id": "C046-J3-P2", "input": {"cv": "C046", "job": "J3", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "met", "metadata": {"requirement": "dbt"}}
+{"id": "C046-J3-P3", "input": {"cv": "C046", "job": "J3", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Demand forecasting or time-series analysis"}}
+{"id": "C046-J3-P4", "input": {"cv": "C046", "job": "J3", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Advanced Excel"}}
+{"id": "C046-J3-P5", "input": {"cv": "C046", "job": "J3", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Retail or e-commerce experience"}}
+{"id": "C048-J1-R1", "input": {"cv": "C048", "job": "J1", "kind": "required", "number": 1, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "3+ years building ML or NLP systems professionally"}}
+{"id": "C048-J1-R2", "input": {"cv": "C048", "job": "J1", "kind": "required", "number": 2, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Python"}}
+{"id": "C048-J1-R3", "input": {"cv": "C048", "job": "J1", "kind": "required", "number": 3, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Building LLM applications (prompting, structured outputs, tool calling)"}}
+{"id": "C048-J1-R4", "input": {"cv": "C048", "job": "J1", "kind": "required", "number": 4, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "RAG pipelines (chunking, embeddings, vector search)"}}
+{"id": "C048-J1-R5", "input": {"cv": "C048", "job": "J1", "kind": "required", "number": 5, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Deep learning framework"}}
+{"id": "C048-J1-R6", "input": {"cv": "C048", "job": "J1", "kind": "required", "number": 6, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Offline evaluation of ML/LLM systems"}}
+{"id": "C048-J1-R7", "input": {"cv": "C048", "job": "J1", "kind": "required", "number": 7, "count": 8}, "expected_output": "unknown", "metadata": {"requirement": "Docker / deploying models as services"}}
+{"id": "C048-J1-R8", "input": {"cv": "C048", "job": "J1", "kind": "required", "number": 8, "count": 8}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS, Engineering, Mathematics or related, or equivalent experience"}}
+{"id": "C048-J1-P1", "input": {"cv": "C048", "job": "J1", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Fine-tuning language models"}}
+{"id": "C048-J1-P2", "input": {"cv": "C048", "job": "J1", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Vector databases"}}
+{"id": "C048-J1-P3", "input": {"cv": "C048", "job": "J1", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Model serving and inference optimisation"}}
+{"id": "C048-J1-P4", "input": {"cv": "C048", "job": "J1", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "met", "metadata": {"requirement": "Major cloud provider"}}
+{"id": "C048-J1-P5", "input": {"cv": "C048", "job": "J1", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Master's in ML, CS or related"}}
+{"id": "C048-J2-R1", "input": {"cv": "C048", "job": "J2", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "3+ years of professional backend development"}}
+{"id": "C048-J2-R2", "input": {"cv": "C048", "job": "J2", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Python"}}
+{"id": "C048-J2-R3", "input": {"cv": "C048", "job": "J2", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "REST APIs with FastAPI or similar framework"}}
+{"id": "C048-J2-R4", "input": {"cv": "C048", "job": "J2", "kind": "required", "number": 4, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Relational database design and SQL"}}
+{"id": "C048-J2-R5", "input": {"cv": "C048", "job": "J2", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Docker and CI/CD"}}
+{"id": "C048-J2-R6", "input": {"cv": "C048", "job": "J2", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Automated testing"}}
+{"id": "C048-J2-R7", "input": {"cv": "C048", "job": "J2", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in CS or related, or equivalent experience"}}
+{"id": "C048-J2-P1", "input": {"cv": "C048", "job": "J2", "kind": "preferred", "number": 1, "count": 6}, "expected_output": "met", "metadata": {"requirement": "Message queues or event streaming"}}
+{"id": "C048-J2-P2", "input": {"cv": "C048", "job": "J2", "kind": "preferred", "number": 2, "count": 6}, "expected_output": "met", "metadata": {"requirement": "Kubernetes"}}
+{"id": "C048-J2-P3", "input": {"cv": "C048", "job": "J2", "kind": "preferred", "number": 3, "count": 6}, "expected_output": "met", "metadata": {"requirement": "AWS"}}
+{"id": "C048-J2-P4", "input": {"cv": "C048", "job": "J2", "kind": "preferred", "number": 4, "count": 6}, "expected_output": "met", "metadata": {"requirement": "Observability tooling"}}
+{"id": "C048-J2-P5", "input": {"cv": "C048", "job": "J2", "kind": "preferred", "number": 5, "count": 6}, "expected_output": "met", "metadata": {"requirement": "API security practices"}}
+{"id": "C048-J2-P6", "input": {"cv": "C048", "job": "J2", "kind": "preferred", "number": 6, "count": 6}, "expected_output": "unknown", "metadata": {"requirement": "Payments or fintech background"}}
+{"id": "C048-J3-R1", "input": {"cv": "C048", "job": "J3", "kind": "required", "number": 1, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "2+ years in a data analysis role"}}
+{"id": "C048-J3-R2", "input": {"cv": "C048", "job": "J3", "kind": "required", "number": 2, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Advanced SQL (joins, aggregations, window functions)"}}
+{"id": "C048-J3-R3", "input": {"cv": "C048", "job": "J3", "kind": "required", "number": 3, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "BI dashboards"}}
+{"id": "C048-J3-R4", "input": {"cv": "C048", "job": "J3", "kind": "required", "number": 4, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Data analysis with Python (pandas) or R"}}
+{"id": "C048-J3-R5", "input": {"cv": "C048", "job": "J3", "kind": "required", "number": 5, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Statistics: hypothesis testing and A/B testing"}}
+{"id": "C048-J3-R6", "input": {"cv": "C048", "job": "J3", "kind": "required", "number": 6, "count": 7}, "expected_output": "unknown", "metadata": {"requirement": "Communicating insights to non-technical stakeholders"}}
+{"id": "C048-J3-R7", "input": {"cv": "C048", "job": "J3", "kind": "required", "number": 7, "count": 7}, "expected_output": "met", "metadata": {"requirement": "Bachelor's in Statistics, Economics, Mathematics, CS or related"}}
+{"id": "C048-J3-P1", "input": {"cv": "C048", "job": "J3", "kind": "preferred", "number": 1, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Cloud data warehouse"}}
+{"id": "C048-J3-P2", "input": {"cv": "C048", "job": "J3", "kind": "preferred", "number": 2, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "dbt"}}
+{"id": "C048-J3-P3", "input": {"cv": "C048", "job": "J3", "kind": "preferred", "number": 3, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Demand forecasting or time-series analysis"}}
+{"id": "C048-J3-P4", "input": {"cv": "C048", "job": "J3", "kind": "preferred", "number": 4, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Advanced Excel"}}
+{"id": "C048-J3-P5", "input": {"cv": "C048", "job": "J3", "kind": "preferred", "number": 5, "count": 5}, "expected_output": "unknown", "metadata": {"requirement": "Retail or e-commerce experience"}}
