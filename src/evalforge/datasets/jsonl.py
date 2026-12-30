@@ -93,7 +93,10 @@ def _decode_line(raw_line: bytes) -> dict[str, Any]:
         raise ValueError(f"invalid UTF-8 at byte {error.start + 1}") from None
     try:
         record = json.loads(
-            text, parse_constant=_reject_constant, object_pairs_hook=_object_without_duplicates
+            text,
+            parse_constant=_reject_constant,
+            parse_int=_parse_integer,
+            object_pairs_hook=_object_without_duplicates,
         )
     except json.JSONDecodeError as error:
         raise ValueError(f"invalid JSON at column {error.colno}: {error.msg}") from None
@@ -106,6 +109,13 @@ def _decode_line(raw_line: bytes) -> dict[str, Any]:
 
 def _reject_constant(name: str) -> None:
     raise ValueError(f"invalid JSON: {name} is not allowed")
+
+
+def _parse_integer(digits: str) -> int:
+    try:
+        return int(digits)
+    except ValueError:  # Python limits the number of digits it converts.
+        raise ValueError("contains a number that is too large") from None
 
 
 def _object_without_duplicates(pairs: list[tuple[str, Any]]) -> dict[str, Any]:

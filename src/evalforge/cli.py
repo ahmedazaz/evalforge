@@ -22,6 +22,7 @@ app = typer.Typer(
     name="evalforge",
     help="Evaluate AI applications and detect regressions.",
     no_args_is_help=True,
+    pretty_exceptions_show_locals=False,  # Local variables may contain secrets.
 )
 dataset_app = typer.Typer(help="Import and inspect datasets.", no_args_is_help=True)
 app.add_typer(dataset_app, name="dataset")
@@ -59,7 +60,10 @@ def _dataset_service() -> Iterator[DatasetService]:
             engine.dispose()
     except EvalForgeError as error:
         message = str(error)
-    except OperationalError:
+    except OperationalError as error:
+        # Only connection failures have no SQLSTATE; other failures must not be mislabelled.
+        if getattr(error.orig, "sqlstate", None) is not None:
+            raise
         message = "Cannot use the database. Check that it is running and EVALFORGE_DATABASE_URL."
     except ProgrammingError as error:
         if not isinstance(error.orig, UndefinedTable):

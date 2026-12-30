@@ -49,6 +49,15 @@ def test_cases_are_stored_without_loss_and_in_order(service: DatasetService) -> 
     assert cases[2].input == "مرحبا"
 
 
+def test_longest_allowed_id_can_be_stored(service: DatasetService) -> None:
+    # Four-byte characters give the largest possible index entry.
+    case_id = "".join(chr(0x1F300 + number) for number in range(200))
+
+    service.import_jsonl("demo", f'{{"id": "{case_id}", "input": "x"}}'.encode())
+
+    assert service.get("demo")[1][0].id == case_id
+
+
 def test_new_content_creates_a_version_and_old_content_returns_its_own(
     service: DatasetService,
 ) -> None:

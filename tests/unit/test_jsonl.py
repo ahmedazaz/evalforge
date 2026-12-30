@@ -69,6 +69,14 @@ def test_empty_file_is_rejected(content: str) -> None:
     ("line", "expected"),
     [
         ("[]", "line 1: must be a JSON object"),
+        (
+            '{"id": "' + "a" * 201 + '", "input": "x"}',
+            "line 1: id: String should have at most 200 characters",
+        ),
+        (
+            '{"id": "a", "input": "x", "expected_output": ' + "9" * 5000 + "}",
+            "line 1: contains a number that is too large",
+        ),
         ('{"id": 5, "input": "x"}', "line 1: id: Input should be a valid string"),
         ('{"id": " ", "input": "x"}', "line 1: id: must not be empty"),
         ('{"id": "a", "input": 5}', "line 1: input: must be a string or an object"),

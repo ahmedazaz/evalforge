@@ -13,13 +13,16 @@ def _require_string_or_object(value: Any) -> Any:
     return value
 
 
+MAX_ID_LENGTH = 200  # PostgreSQL cannot index very long text.
+
+
 class TestCase(BaseModel):
     """One question for the application, with an optional reference answer."""
 
     __test__: ClassVar[bool] = False  # Stops pytest from collecting this class.
     model_config = ConfigDict(extra="forbid", frozen=True, strict=True)
 
-    id: str = Field(min_length=1, pattern=r"\S")
+    id: str = Field(min_length=1, max_length=MAX_ID_LENGTH, pattern=r"\S")
     input: Annotated[str | dict[str, JsonValue], BeforeValidator(_require_string_or_object)]
     expected_output: JsonValue = None
     metadata: dict[str, JsonValue] = Field(default_factory=dict)

@@ -59,7 +59,7 @@ UTF-8 JSONL: one JSON object per line. Blank lines are ignored.
 
 | Field | Type | Required | Meaning |
 |---|---|---|---|
-| `id` | non-empty string | yes | Unique within the file; matches cases between runs |
+| `id` | string, 1 to 200 characters | yes | Unique within the file; matches cases between runs |
 | `input` | string or object | yes | Sent to the application |
 | `expected_output` | any JSON value | no | Reference answer; required by exact match |
 | `metadata` | object | no | Tags or per-case data |

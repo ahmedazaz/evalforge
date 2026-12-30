@@ -8,7 +8,9 @@ Newest entry first.
 - Removed the planned dataset description, because nothing uses it yet.
 - Started before Phase 2 finished, with approval, because GitHub had not started the CI
   jobs. Nothing from this phase is merged until CI passes.
-- Verified locally: Ruff, mypy, 34 unit tests and 20 PostgreSQL integration tests pass.
+- Verified locally: Ruff, mypy, 36 unit tests and 21 PostgreSQL integration tests pass.
+- A review with difficult inputs found that very long case IDs failed in the database with
+  a misleading message. IDs are now limited to 200 characters.
 
 ## 2026-12-30: Phase 2, Project Setup (in progress)
 
