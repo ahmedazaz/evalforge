@@ -56,6 +56,8 @@ auth_token_env = "MY_APP_TOKEN"
 `auth_token_env` is optional. It names an environment variable whose value is sent as a
 bearer token. If your API uses other fields, write a small Python function that calls it.
 
+The [ai-recruiter example](../examples/ai-recruiter/README.md) does this for a real application.
+
 To try HTTP with the demo, run `uv run python examples/support-bot/support_bot.py`, then use
 `http.toml` in another terminal.
 
