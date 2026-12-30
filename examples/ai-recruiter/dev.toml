@@ -1,6 +1,5 @@
 dataset_file = "dev.jsonl"
 application = "ai-recruiter-assistant"
-prompt_version = "match-v1"
 
 [target]
 type = "python"
