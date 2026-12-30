@@ -73,3 +73,18 @@ def test_unreachable_database_does_not_expose_the_password(
     assert result.exit_code == 2
     assert "Cannot use the database" in result.stderr
     assert "top-secret" not in result.output
+
+
+@pytest.mark.usefixtures("configured")
+def test_run_uses_a_stored_dataset(tmp_path: Path) -> None:
+    example = EXAMPLES / "support-bot"
+    run("import", "questions", str(example / "questions.jsonl"))
+    config = (example / "good.toml").read_text()
+    config = config.replace('dataset_file = "questions.jsonl"', 'dataset = "questions"')
+    (tmp_path / "run.toml").write_text(config)
+    (tmp_path / "support_bot.py").write_text((example / "support_bot.py").read_text())
+
+    result = CliRunner().invoke(app, ["run", "--config", str(tmp_path / "run.toml")])
+
+    assert result.exit_code == 0
+    assert "questions version 1 (5 cases)" in result.output

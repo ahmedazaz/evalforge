@@ -2,6 +2,17 @@
 
 Newest entry first.
 
+## 2026-12-30: Phase 4, Evaluation Engine (in review)
+
+- Added targets, deterministic metrics, the engine, summaries and `evalforge run`.
+- Added `dataset_file`, so that CI does not need a database (ADR-013).
+- The demo scores 100% for the good version and 60% for the degraded one, as designed.
+- Started before CI ran on GitHub, with approval. Not merged until CI passes.
+- Verified locally: Ruff, mypy, 112 unit tests and 22 integration tests pass. Eight
+  deliberate mistakes in the code are each caught by a test, after three tests were
+  strengthened.
+- Not included: saving runs (Phase 5), and evaluating one of our real applications.
+
 ## 2026-12-30: Phase 3, Dataset Management (in review)
 
 - Added dataset validation, immutable versions, migrations and CLI commands.

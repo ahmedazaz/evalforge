@@ -14,3 +14,6 @@ Based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions foll
 - Local PostgreSQL through Docker Compose
 - JSONL dataset validation that reports every problem with its line and field
 - Immutable dataset versions, and `dataset import`, `list` and `show` commands
+- HTTP and Python targets for connecting an application
+- Exact match, keyword and JSON Schema metrics, plus error rate and latency
+- `evalforge run`, configured with a TOML file, and a demo application
