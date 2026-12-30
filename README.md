@@ -7,7 +7,8 @@ EvalForge will run an LLM, RAG or agent application against a fixed dataset, sco
 answers, record the run and compare it with an approved baseline. When quality falls
 below your thresholds, it can fail the CI pipeline.
 
-> **Status: design stage.** There is no usable software yet. Progress is tracked in
+> **Status: early development.** The project setup exists, but it cannot evaluate
+> anything yet. Progress is tracked in
 > [milestones](https://github.com/ahmedazaz/evalforge/milestones).
 
 ## How it will work
@@ -25,6 +26,19 @@ dataset version -> run application -> score cases -> save run -> compare with ba
 - CLI, REST API, dashboard and CI gate
 
 LLM-as-a-Judge and RAG metrics follow after the MVP.
+
+## Development quick start
+
+Requires [uv](https://docs.astral.sh/uv/) and Docker.
+
+```bash
+uv sync
+cp .env.example .env
+docker compose up -d --wait
+uv run pytest
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for all checks.
 
 ## Documentation
 
