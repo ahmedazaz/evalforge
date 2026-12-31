@@ -12,11 +12,14 @@ Newest entry first.
 - A review with difficult inputs found that very long case IDs failed in the database with
   a misleading message. IDs are now limited to 200 characters.
 
-## 2026-12-30: Phase 2, Project Setup (in progress)
+## 2026-12-30: Phase 2, Project Setup
 
 - Added the Python project, settings, local PostgreSQL and the first tests.
 - Verified locally: Ruff, mypy, 6 unit tests and 1 PostgreSQL integration test pass.
-- Remaining: continuous integration (P2-3).
+- Added continuous integration on 2026-12-31: Ruff, mypy and pytest with PostgreSQL run on
+  every pull request and on `main`.
+- Verified on GitHub: the pipeline passes on the clean branch and on `main`, and fails in
+  both jobs when a test is deliberately broken (PR #38, closed without merging).
 
 ## 2026-12-30: Phase 1, Requirements & Architecture
 
