@@ -1,0 +1,5 @@
+{"id": "refund-time", "input": "How long do refunds take?", "expected_output": "5 days", "metadata": {"topic": "refunds"}}
+{"id": "refund-used", "input": "Can I return a used product?", "expected_output": "No", "metadata": {"topic": "refunds"}}
+{"id": "shipping-cost", "input": "How much is standard shipping?", "expected_output": "Free", "metadata": {"topic": "shipping"}}
+{"id": "order-status", "input": {"question": "Where is my order?", "order_id": 1042}, "expected_output": {"status": "shipped"}, "metadata": {"topic": "orders"}}
+{"id": "greeting", "input": "Hello!", "metadata": {"topic": "general"}}

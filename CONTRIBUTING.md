@@ -42,6 +42,9 @@ uv run pytest
 ```
 
 - `uv run pytest -m "not integration"` runs only the tests that need no database.
+- Integration tests create and delete their own temporary database.
+- After changing `storage/tables.py`, run
+  `uv run alembic revision --autogenerate -m "summary"` and review the generated file.
 - `docker compose down` stops PostgreSQL and keeps its data.
 - If port 5432 is already in use, stop the other service or change the port in both
   `compose.yaml` and `.env`.

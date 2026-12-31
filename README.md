@@ -7,8 +7,8 @@ EvalForge will run an LLM, RAG or agent application against a fixed dataset, sco
 answers, record the run and compare it with an approved baseline. When quality falls
 below your thresholds, it can fail the CI pipeline.
 
-> **Status: early development.** The project setup exists, but it cannot evaluate
-> anything yet. Progress is tracked in
+> **Status: early development.** Datasets can be imported and versioned. Evaluation is
+> not available yet. Progress is tracked in
 > [milestones](https://github.com/ahmedazaz/evalforge/milestones).
 
 ## How it will work
@@ -35,13 +35,22 @@ Requires [uv](https://docs.astral.sh/uv/) and Docker.
 uv sync
 cp .env.example .env
 docker compose up -d --wait
+uv run alembic upgrade head
 uv run pytest
+```
+
+Try the sample dataset:
+
+```bash
+uv run evalforge dataset import support-questions examples/support-questions.jsonl
+uv run evalforge dataset show support-questions
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for all checks.
 
 ## Documentation
 
+- [Dataset guide](docs/DATASETS.md)
 - [Product requirements](docs/PRD.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Decisions](docs/DECISIONS.md)

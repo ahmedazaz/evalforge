@@ -3,10 +3,12 @@
 from pydantic import PostgresDsn, ValidationError
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
+from evalforge.errors import EvalForgeError
+
 ENV_PREFIX = "EVALFORGE_"
 
 
-class ConfigurationError(Exception):
+class ConfigurationError(EvalForgeError):
     """Settings are missing or invalid."""
 
 

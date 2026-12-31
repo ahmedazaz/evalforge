@@ -59,7 +59,7 @@ UTF-8 JSONL: one JSON object per line. Blank lines are ignored.
 
 | Field | Type | Required | Meaning |
 |---|---|---|---|
-| `id` | non-empty string | yes | Unique within the file; matches cases between runs |
+| `id` | string, 1 to 200 characters | yes | Unique within the file; matches cases between runs |
 | `input` | string or object | yes | Sent to the application |
 | `expected_output` | any JSON value | no | Reference answer; required by exact match |
 | `metadata` | object | no | Tags or per-case data |
@@ -81,6 +81,9 @@ Invalid:
 | `{"input": "Hello"}` | `id` is missing |
 | `{"id": "a", "input": 5}` | `input` is not a string or object |
 | `{"id": "a", "input": "Hi", "expected": "Hello"}` | Unknown field; rejecting it catches typing mistakes |
+
+Values PostgreSQL cannot store, such as null characters, and nesting deeper than 100
+levels are also rejected.
 
 The content hash is SHA-256 over the parsed cases in file order, serialized with sorted
 keys. Formatting changes do not create a version; changed content or order does.
@@ -186,14 +189,15 @@ pass, because missing scores could hide a regression.
 
 | Table | Key columns | Constraints |
 |---|---|---|
-| `datasets` | `id`, `name`, `description` | `name` unique |
-| `dataset_versions` | `id`, `dataset_id`, `version`, `content_hash`, `created_at` | (`dataset_id`, `version`) and (`dataset_id`, `content_hash`) unique |
-| `test_cases` | `id`, `dataset_version_id`, `case_id`, `position`, `input`, `expected_output`, `metadata` | (`dataset_version_id`, `case_id`) unique |
+| `datasets` | `id`, `name` | `name` unique |
+| `dataset_versions` | `id`, `dataset_id`, `version`, `content_hash`, `case_count`, `created_at` | (`dataset_id`, `version`) and (`dataset_id`, `content_hash`) unique |
+| `test_cases` | `id`, `dataset_version_id`, `case_id`, `position`, `input`, `has_expected_output`, `expected_output`, `metadata` | (`dataset_version_id`, `case_id`) unique |
 | `runs` | `id`, `dataset_version_id`, `application`, `prompt_version`, `config`, `status`, `aggregates`, `started_at`, `finished_at` | `status`: pending, running, completed or failed |
 | `case_results` | `id`, `run_id`, `test_case_id`, `output`, `contexts`, `metadata`, `latency_ms`, `error` | (`run_id`, `test_case_id`) unique |
 | `metric_scores` | `id`, `case_result_id`, `metric`, `version`, `kind`, `value`, `passed`, `reason`, `error` | (`case_result_id`, `metric`) unique |
 | `baselines` | `application`, `dataset_id`, `run_id`, `updated_at` | (`application`, `dataset_id`) primary key |
 
+`has_expected_output` separates an expected answer of `null` from no expected answer.
 Variable JSON values use JSONB. Fields used for filtering are normal columns.
 
 ## CI operation
