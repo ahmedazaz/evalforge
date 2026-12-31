@@ -1,0 +1,13 @@
+dataset_file = "questions.jsonl"
+application = "support-bot"
+prompt_version = "v1"
+
+[target]
+type = "http"
+url = "http://127.0.0.1:9000/answer"
+
+[[metrics]]
+name = "exact_match"
+
+[[metrics]]
+name = "keyword"

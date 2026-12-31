@@ -106,6 +106,8 @@ Request and response, which are also the HTTP target's JSON bodies:
 ```
 
 - `output` is required and can be any JSON value. `contexts` and `metadata` are optional.
+- An HTTP target sends the request with `POST`. A Python target is a function that takes the
+  request as a `dict` and returns the response as a `dict`; it can be `async`.
 - `expected_output` is never sent, so the application cannot see the answer.
 - The engine measures latency around `invoke`. Timeouts, non-2xx responses and invalid
   bodies become an application error on that case.
@@ -128,6 +130,10 @@ Example score, with `value` between 0 and 1:
 {"metric": "exact_match", "version": "1", "kind": "deterministic", "value": 0.0, "passed": false, "reason": "Expected \"5 days\", got \"3 days\""}
 ```
 
+A metric also validates its settings, reports a snapshot of them for the run record, and
+says what data a case is missing. New metrics are listed in `metrics/registry.py`; the
+engine does not change.
+
 The version changes whenever scoring behaviour changes. Latency and error rate are
 measured by the engine, so they are not `Metric` implementations.
 
@@ -140,14 +146,16 @@ measured by the engine, so they are not `Metric` implementations.
 
 - **Metric mean and pass rate:** over scored cases, always shown with that count.
 - **Error rate:** application errors divided by all cases.
-- **Latency p50 and p95:** over cases that returned a response.
+- **Latency p50 and p95:** nearest-rank percentiles over cases that returned a valid
+  response. Higher concurrency can increase the measured latency.
 
 ## Comparison and thresholds
 
 Runs are comparable when both are completed and have the same dataset content hash,
 metric names, metric versions and metric settings. Otherwise the comparison is refused.
 
-Example run configuration:
+Example run configuration. The `[thresholds]` section is added in Phase 6 and rejected until
+then, so that a gate is never silently ignored:
 
 ```toml
 dataset = "support-questions"
@@ -206,9 +214,13 @@ A CI machine cannot see a developer's database, so runs can be exported to versi
 JSON files. The gate compares a new run with a baseline file kept in the application's
 repository. Updating that file is a normal, reviewable change.
 
+A run can also read its dataset from a file (`dataset_file`) instead of the database.
+
 ## Security
 
 - Configuration holds the *name* of a secret's environment variable, never its value.
+- URLs with a user name or password are rejected. Do not put tokens in the query string,
+  because the URL is part of the run record.
 - Python callable targets work only from the CLI. Through the API they would allow
   remote code execution.
 - The API calls only allowlisted HTTP targets, to prevent requests to internal services.

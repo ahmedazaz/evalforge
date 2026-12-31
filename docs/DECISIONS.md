@@ -1,7 +1,7 @@
 # Decisions
 
 Each entry records an important choice. To change one, add a new entry that replaces it;
-do not rewrite history. All entries below were accepted on 2026-12-30.
+do not rewrite history. ADR-001 to ADR-012 were accepted on 2026-12-30.
 
 ## ADR-001: Use a modular monolith
 
@@ -86,3 +86,14 @@ do not rewrite history. All entries below were accepted on 2026-12-30.
 - **Decision:** Use Streamlit and let it read data only through the API.
 - **Alternatives:** React gives more control but adds a language and build system. Direct database access would duplicate logic.
 - **Consequences:** Fast to build, with limited control over interaction.
+
+## ADR-013: Let runs read a dataset file
+
+- **Status:** Proposed with Phase 4.
+- **Context:** CI has no permanent database, but a run could only name a stored dataset.
+- **Decision:** Accept either `dataset` (stored) or `dataset_file` (JSONL). Both record the
+  content hash.
+- **Alternatives:** Importing the dataset into a temporary database on every CI run works, but
+  is slower and needs more setup.
+- **Consequences:** CI and quick trials need no database. Runs from a file have no version
+  number, so comparison relies on the content hash, as already planned.

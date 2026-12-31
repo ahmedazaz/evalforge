@@ -7,8 +7,8 @@ EvalForge will run an LLM, RAG or agent application against a fixed dataset, sco
 answers, record the run and compare it with an approved baseline. When quality falls
 below your thresholds, it can fail the CI pipeline.
 
-> **Status: early development.** Datasets can be imported and versioned. Evaluation is
-> not available yet. Progress is tracked in
+> **Status: early development.** EvalForge can evaluate an application and print the
+> scores. Saving and comparing runs is not available yet. Progress is tracked in
 > [milestones](https://github.com/ahmedazaz/evalforge/milestones).
 
 ## How it will work
@@ -39,7 +39,14 @@ uv run alembic upgrade head
 uv run pytest
 ```
 
-Try the sample dataset:
+Evaluate the two versions of the demo application. This needs no database:
+
+```bash
+uv run evalforge run --config examples/support-bot/good.toml
+uv run evalforge run --config examples/support-bot/degraded.toml
+```
+
+Store a dataset:
 
 ```bash
 uv run evalforge dataset import support-questions examples/support-questions.jsonl
@@ -50,6 +57,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for all checks.
 
 ## Documentation
 
+- [Evaluation guide](docs/EVALUATION.md)
 - [Dataset guide](docs/DATASETS.md)
 - [Product requirements](docs/PRD.md)
 - [Architecture](docs/ARCHITECTURE.md)

@@ -1,5 +1,6 @@
 """Command-line interface."""
 
+import asyncio
 from collections.abc import Iterator
 from contextlib import contextmanager
 from datetime import UTC
@@ -12,11 +13,17 @@ from psycopg.errors import UndefinedTable
 from sqlalchemy.exc import OperationalError, ProgrammingError
 
 from evalforge.config import load_settings
+from evalforge.datasets.hashing import content_hash
+from evalforge.datasets.jsonl import parse_jsonl
 from evalforge.errors import EvalForgeError
+from evalforge.models import CaseResult, EvaluationRun
+from evalforge.run_config import RunConfigError, load_run_config
 from evalforge.services.datasets import DatasetService
+from evalforge.services.evaluations import run_evaluation
 from evalforge.storage.database import create_database_engine
 
 EXIT_ERROR = 2
+MAX_LISTED_FAILURES = 10
 
 app = typer.Typer(
     name="evalforge",
@@ -50,14 +57,10 @@ def main(
 
 
 @contextmanager
-def _dataset_service() -> Iterator[DatasetService]:
-    """Provide the service, and turn expected failures into a message and exit code 2."""
+def _expected_errors() -> Iterator[None]:
+    """Turn expected failures into a message and exit code 2."""
     try:
-        engine = create_database_engine(str(load_settings().database_url))
-        try:
-            yield DatasetService(engine)
-        finally:
-            engine.dispose()
+        yield
     except EvalForgeError as error:
         message = str(error)
     except OperationalError as error:
@@ -73,6 +76,16 @@ def _dataset_service() -> Iterator[DatasetService]:
         return
     typer.echo(message, err=True)
     raise typer.Exit(EXIT_ERROR)
+
+
+@contextmanager
+def _dataset_service() -> Iterator[DatasetService]:
+    with _expected_errors():
+        engine = create_database_engine(str(load_settings().database_url))
+        try:
+            yield DatasetService(engine)
+        finally:
+            engine.dispose()
 
 
 @dataset_app.command("import")
@@ -123,3 +136,86 @@ def show_dataset(
         typer.echo(case.model_dump_json(exclude_unset=True))
     if len(cases) > limit:
         typer.echo(f"... {len(cases) - limit} more")
+
+
+@app.command("run")
+def run(
+    config_file: Annotated[
+        Path,
+        typer.Option("--config", help="TOML run configuration.", exists=True, dir_okay=False),
+    ],
+) -> None:
+    """Evaluate an application and print a summary."""
+    with _expected_errors():
+        config = load_run_config(config_file)
+        base_dir = config_file.parent
+        if config.dataset_file is not None:
+            try:
+                content = (base_dir / config.dataset_file).read_bytes()
+            except OSError as error:
+                raise RunConfigError(f"Cannot read dataset_file: {error}") from None
+            cases = parse_jsonl(content)
+            name, version, dataset_hash = config.dataset_file, None, content_hash(cases)
+        else:
+            assert config.dataset is not None  # noqa: S101 - guaranteed by RunConfig
+            with _dataset_service() as service:
+                stored, cases = service.get(config.dataset, config.dataset_version)
+            name, version, dataset_hash = stored.name, stored.version, stored.content_hash
+        result = asyncio.run(
+            run_evaluation(
+                config,
+                base_dir,
+                cases,
+                dataset=name,
+                dataset_version=version,
+                dataset_hash=dataset_hash,
+            )
+        )
+    _print_run(result)
+    if result.summary.application_errors == result.summary.case_count:
+        typer.echo("The application did not answer any case.", err=True)
+        raise typer.Exit(EXIT_ERROR)
+
+
+def _print_run(result: EvaluationRun) -> None:
+    summary = result.summary
+    version = f" version {result.dataset_version}" if result.dataset_version else ""
+    prompt = f" (prompt {result.prompt_version})" if result.prompt_version else ""
+    typer.echo(f"Application: {result.application}{prompt}")
+    typer.echo(f"Dataset:     {result.dataset}{version} ({summary.case_count} cases)")
+    typer.echo("")
+    typer.echo(f"{'METRIC':<14}{'KIND':<15}{'PASSED':>9}{'PASS RATE':>11}{'MEAN':>7}")
+    for metric in summary.metrics:
+        rate = "-" if metric.pass_rate is None else f"{metric.pass_rate:.1%}"
+        mean = "-" if metric.mean is None else f"{metric.mean:.2f}"
+        passed = f"{metric.passed}/{metric.scored}"
+        typer.echo(f"{metric.metric:<14}{metric.kind:<15}{passed:>9}{rate:>11}{mean:>7}")
+    typer.echo("")
+    typer.echo(f"Error rate:  {summary.error_rate:.1%} ({summary.application_errors} errors)")
+    if summary.latency_p50_ms is not None and summary.latency_p95_ms is not None:
+        typer.echo(
+            f"Latency:     p50 {summary.latency_p50_ms:.1f} ms, p95 {summary.latency_p95_ms:.1f} ms"
+        )
+    evaluator_errors = sum(metric.evaluator_errors for metric in summary.metrics)
+    if evaluator_errors:
+        typer.echo(f"Warning: {evaluator_errors} scores are missing because a metric failed.")
+
+    problems = [
+        f"- {item.case_id}: {problem}" for item in result.results if (problem := _problem(item))
+    ]
+    if problems:
+        typer.echo(f"\nCases with problems ({len(problems)}):")
+        for line in problems[:MAX_LISTED_FAILURES]:
+            typer.echo(line)
+        if len(problems) > MAX_LISTED_FAILURES:
+            typer.echo(f"... {len(problems) - MAX_LISTED_FAILURES} more")
+
+
+def _problem(result: CaseResult) -> str:
+    if result.error is not None:
+        return f"application error: {result.error}"
+    return "; ".join(
+        f"{score.metric}: {f'metric failed: {score.error}' if score.error else score.reason}"
+        for score in result.scores
+        if not score.passed
+    )

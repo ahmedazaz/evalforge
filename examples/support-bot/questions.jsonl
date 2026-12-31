@@ -1,0 +1,5 @@
+{"id": "refund-time", "input": "How long do refunds take?", "expected_output": "Refunds take 5 days.", "metadata": {"required_keywords": ["5 days"]}}
+{"id": "return-used", "input": "Can I return a used product?", "expected_output": "Used products cannot be returned.", "metadata": {"required_keywords": ["cannot"]}}
+{"id": "shipping-cost", "input": "How much is standard shipping?", "expected_output": "Standard shipping is free.", "metadata": {"required_keywords": ["free"]}}
+{"id": "opening-hours", "input": "When are you open?", "expected_output": "We are open from 9:00 to 17:00.", "metadata": {"required_keywords": ["9:00", "17:00"]}}
+{"id": "unknown", "input": "Who will win the election?", "expected_output": "I can only answer questions about our shop.", "metadata": {"required_keywords": ["only"], "forbidden_keywords": ["will win"]}}

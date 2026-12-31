@@ -1,7 +1,6 @@
 """Parse and validate JSONL datasets."""
 
 import json
-import math
 from collections.abc import Sequence
 from dataclasses import dataclass
 from typing import Any
@@ -9,9 +8,9 @@ from typing import Any
 from pydantic import ValidationError
 
 from evalforge.errors import EvalForgeError
+from evalforge.json_values import MAX_NESTING, unstorable_reason
 from evalforge.models import TestCase
 
-MAX_NESTING = 100
 _UTF8_BOM = b"\xef\xbb\xbf"
 
 
@@ -115,7 +114,7 @@ def _parse_integer(digits: str) -> int:
     try:
         return int(digits)
     except ValueError:  # Python limits the number of digits it converts.
-        raise ValueError("contains a number that is too large") from None
+        raise ValueError("contains a number that is not finite or is too large") from None
 
 
 def _object_without_duplicates(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
@@ -130,33 +129,10 @@ def _object_without_duplicates(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
 def _record_problems(record: dict[str, Any], line: int) -> list[DatasetIssue]:
     problems = []
     for field, value in record.items():
-        message = _unstorable_reason(field) or _unstorable_reason(value)
+        message = unstorable_reason(field) or unstorable_reason(value)
         if message:
             problems.append(DatasetIssue(message, line, json.dumps(field)[1:-1]))
     return problems
-
-
-def _unstorable_reason(value: Any, depth: int = 0) -> str | None:
-    """Explain why a parsed JSON value cannot be stored in PostgreSQL, if it cannot."""
-    if depth > MAX_NESTING:
-        return f"nested deeper than {MAX_NESTING} levels"
-    if isinstance(value, str):
-        if "\x00" in value:
-            return "contains a null character"
-        if any("\ud800" <= character <= "\udfff" for character in value):
-            return "contains an invalid Unicode character"
-    elif isinstance(value, float) and not math.isfinite(value):
-        return "contains a number that is too large"
-    elif isinstance(value, dict):
-        for key, item in value.items():
-            reason = _unstorable_reason(key) or _unstorable_reason(item, depth + 1)
-            if reason:
-                return reason
-    elif isinstance(value, list):
-        for item in value:
-            if reason := _unstorable_reason(item, depth + 1):
-                return reason
-    return None
 
 
 def _readable_message(error_type: str, message: str) -> str:

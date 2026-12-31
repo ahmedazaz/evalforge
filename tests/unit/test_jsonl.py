@@ -75,7 +75,7 @@ def test_empty_file_is_rejected(content: str) -> None:
         ),
         (
             '{"id": "a", "input": "x", "expected_output": ' + "9" * 5000 + "}",
-            "line 1: contains a number that is too large",
+            "line 1: contains a number that is not finite or is too large",
         ),
         ('{"id": 5, "input": "x"}', "line 1: id: Input should be a valid string"),
         ('{"id": " ", "input": "x"}', "line 1: id: must not be empty"),
@@ -92,7 +92,7 @@ def test_empty_file_is_rejected(content: str) -> None:
         ),
         (
             '{"id": "a", "input": "x", "expected_output": 1e999}',
-            "line 1: expected_output: contains a number that is too large",
+            "line 1: expected_output: contains a number that is not finite or is too large",
         ),
         ('{"id": "a", "input": "\\u0000"}', "line 1: input: contains a null character"),
         (
